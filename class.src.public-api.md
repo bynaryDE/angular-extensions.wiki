@@ -1,0 +1,581 @@
+# Module: class/src/public-api
+
+## Table of contents
+
+### Interfaces
+
+- [IBindModifierGroupOptions](../wiki/class.src.public-api.IBindModifierGroupOptions)
+- [IBindModifierOptions](../wiki/class.src.public-api.IBindModifierOptions)
+- [IUseClassOptions](../wiki/class.src.public-api.IUseClassOptions)
+- [IUseModifierOptions](../wiki/class.src.public-api.IUseModifierOptions)
+
+### Type Aliases
+
+- [ClassList](../wiki/class.src.public-api#classlist)
+
+### Variables
+
+- [BASE\_CLASS](../wiki/class.src.public-api#base_class)
+
+### Functions
+
+- [bindClass](../wiki/class.src.public-api#bindclass)
+- [bindClasses](../wiki/class.src.public-api#bindclasses)
+- [bindModifier](../wiki/class.src.public-api#bindmodifier)
+- [bindModifierGroup](../wiki/class.src.public-api#bindmodifiergroup)
+- [provideBaseClass](../wiki/class.src.public-api#providebaseclass)
+- [useClass](../wiki/class.src.public-api#useclass)
+- [useClasses](../wiki/class.src.public-api#useclasses)
+- [useModifier](../wiki/class.src.public-api#usemodifier)
+- [useModifierGroup](../wiki/class.src.public-api#usemodifiergroup)
+
+## Type Aliases
+
+### ClassList
+
+Ƭ **ClassList**: `string` \| `string`[]
+
+#### Defined in
+
+[class/src/classes.composable.ts:4](https://github.com/bynaryDE/angular-extensions/blob/e63ad47/libs/composables/class/src/classes.composable.ts#L4)
+
+## Variables
+
+### BASE\_CLASS
+
+• `Const` **BASE\_CLASS**: `InjectionToken`\<`string`\>
+
+Injection token for providing a base CSS class.
+
+#### Defined in
+
+[class/src/provide-base-class.ts:6](https://github.com/bynaryDE/angular-extensions/blob/e63ad47/libs/composables/class/src/provide-base-class.ts#L6)
+
+## Functions
+
+### bindClass
+
+▸ **bindClass**\<`T`\>(`className`, `value`): `T`
+
+Toggles a class on the host element based on the value of a signal. Similar to `useClass`, but accepts a boolean signal as an input instead of creating a new one.
+Will return the signal that has been passed in.
+
+#### Type parameters
+
+| Name | Type |
+| :------ | :------ |
+| `T` | extends `Signal`\<`boolean`\> |
+
+#### Parameters
+
+| Name | Type | Description |
+| :------ | :------ | :------ |
+| `className` | `string` | The name of the class to toggle |
+| `value` | `T` | The signal to determine whether the class should be added or removed. When the signal's value is true, the class will be applied. Else it will be removed. |
+
+#### Returns
+
+`T`
+
+**`Example`**
+
+```ts
+import { bindClass } from '@bynary/composables/class';
+
+@Component({
+    selector: 'my-component'
+})
+class MyComponent {
+
+    isLoading: Signal<boolean> = signal(false);
+
+    constructor() {
+        bindClass('loading', this.isLoading);
+    }
+}
+```
+```html
+<my-component></my-component>
+```
+
+will result in
+
+```html
+<my-component class="loading"></my-component>
+```
+
+#### Defined in
+
+[class/src/class.composable.ts:109](https://github.com/bynaryDE/angular-extensions/blob/e63ad47/libs/composables/class/src/class.composable.ts#L109)
+
+___
+
+### bindClasses
+
+▸ **bindClasses**\<`T`\>(`value`): `T`
+
+Binds a set of class to the host element based on the value of a signal. Similar to `useClasses`, but accepts a signal as an input instead of creating a new one.
+Will return the signal that has been passed in.
+
+#### Type parameters
+
+| Name | Type |
+| :------ | :------ |
+| `T` | extends `Signal`\<``null`` \| [`ClassList`](../wiki/class.src.public-api#classlist)\> |
+
+#### Parameters
+
+| Name | Type | Description |
+| :------ | :------ | :------ |
+| `value` | `T` | The signal whose value should be bound |
+
+#### Returns
+
+`T`
+
+**`Example`**
+
+```ts
+import { bindClasses } from '@bynary/composables/class';
+
+@Component({
+    selector: 'my-component'
+})
+class MyComponent {
+
+    classes = signal([ 'foo', 'bar' ]);
+
+    constructor() {
+        bindClasses(this.classes);
+    }
+}
+```
+```html
+<my-component></my-component>
+```
+
+will result in
+
+```html
+<my-component class="my-component primary focusable"></my-component>
+```
+
+**`Example`**
+
+When the signals value changes, the previous classes will be removed.
+```ts
+const classes = signal([ 'foo', 'bar' ]);
+
+bindClasses(classes); // <my-component class="foo bar"></my-component>
+classes.set([ 'baz' ]); // <my-component class="baz"></my-component>
+```
+
+**`Example`**
+
+This method can also be used multiple times to bind different sets of classes to the same element.
+Each use of `bindClasses` will handle the addition & removal of classes on its own, allowing to toggle between different sets of classes.
+
+```ts
+const classesA = signal([ 'foo', 'bar' ]);
+const classesB = signal([ 'x', 'y' ]);
+
+bindClasses(classesA); // <my-component class="foo bar"></my-component>
+bindClasses(classesB); // <my-component class="foo bar x y"></my-component>
+
+classesA.set([ 'baz' ]); // <my-component class="baz x y"></my-component>
+classesB.set([ 'a', 'b' ]); // <my-component class="baz a b"></my-component>
+```
+
+#### Defined in
+
+[class/src/classes.composable.ts:128](https://github.com/bynaryDE/angular-extensions/blob/e63ad47/libs/composables/class/src/classes.composable.ts#L128)
+
+___
+
+### bindModifier
+
+▸ **bindModifier**\<`T`\>(`modifier`, `apply`, `options?`): `T`
+
+Uses the given signal to add or remove the given modifier class on the host element.
+A modifier class requires a base class to be set.
+
+To learn more about modifier classes, see [BEM](https://getbem.com/naming/#modifier).
+
+#### Type parameters
+
+| Name | Type |
+| :------ | :------ |
+| `T` | extends `Signal`\<`boolean`\> |
+
+#### Parameters
+
+| Name | Type | Description |
+| :------ | :------ | :------ |
+| `modifier` | `string` | The name of the modifier |
+| `apply` | `T` | The signal whose value should be bound |
+| `options?` | [`IBindModifierOptions`](../wiki/class.src.public-api.IBindModifierOptions) | A set of [options](../wiki/class.src.public-api.IBindModifierOptions) |
+
+#### Returns
+
+`T`
+
+**`Example`**
+
+It is recommended to provide the base class via `provideBaseClass`
+
+```ts
+import { bindModifier } from '@bynary/composables/class';
+
+@Component({
+    selector: 'my-component',
+    providers: [
+        provideBaseClass('my-component')
+    ]
+})
+class MyComponent {
+
+    isLoading: Signal<boolean> = signal(true);
+
+    constructor() {
+        bindModifier('is-loading', this.isLoading);
+    }
+}
+```
+
+will result in
+
+```html
+<my-component class="my-component my-component--is-loading"></my-component>
+```
+
+**`Example`**
+
+You can also provide the base class per use via the IBinModifierOptions:
+
+```ts
+import { bindModifier } from '@bynary/composables/class';
+
+@Component({
+    selector: 'my-component'
+})
+class MyComponent {
+
+    isLoading: Signal<boolean> = signal(true);
+
+    constructor() {
+        bindModifier('is-loading', this.isLoading, { baseClass: 'my-component' });
+    }
+
+    stopLoading() {
+        this.isLoading.set(false); // Will remove the `my-component--is-loading` class
+    }
+}
+```
+
+will result in
+
+```html
+<my-component class="my-component my-component--is-loading"></my-component>
+```
+
+#### Defined in
+
+[class/src/modifier.composable.ts:132](https://github.com/bynaryDE/angular-extensions/blob/e63ad47/libs/composables/class/src/modifier.composable.ts#L132)
+
+___
+
+### bindModifierGroup
+
+▸ **bindModifierGroup**\<`T`\>(`modifier`, `options?`): `T`
+
+Binds the value of the given signal to the host element as a modifier class.
+
+#### Type parameters
+
+| Name | Type |
+| :------ | :------ |
+| `T` | extends `Signal`\<`undefined` \| ``null`` \| `string`\> |
+
+#### Parameters
+
+| Name | Type | Description |
+| :------ | :------ | :------ |
+| `modifier` | `T` | The signal to bind |
+| `options?` | [`IBindModifierGroupOptions`](../wiki/class.src.public-api.IBindModifierGroupOptions) | A set of [options](../wiki/class.src.public-api.IBindModifierGroupOptions) |
+
+#### Returns
+
+`T`
+
+**`Example`**
+
+```ts
+import { bindModifierGroup } from '@bynary/composables/class';
+
+@Component({
+    selector: 'my-component',
+    providers: [
+        provideBaseClass('my-component')
+    ]
+})
+class MyComponent {
+
+    color = signal('red');
+
+    constructor() {
+        bindModifierGroup(this.color);
+    }
+}
+```
+
+will result in
+
+```html
+<my-component class="my-component my-component--red"></my-component>
+```
+
+a change of color will change the corresponding modifier class:
+
+```ts
+color.set('blue'); // <my-component class="my-component my-component--blue"></my-component>
+```
+
+#### Defined in
+
+[class/src/modifier-group.composable.ts:124](https://github.com/bynaryDE/angular-extensions/blob/e63ad47/libs/composables/class/src/modifier-group.composable.ts#L124)
+
+___
+
+### provideBaseClass
+
+▸ **provideBaseClass**(`baseClass`): `Object`
+
+Provide a base CSS class that should be applied to a host.
+
+#### Parameters
+
+| Name | Type | Description |
+| :------ | :------ | :------ |
+| `baseClass` | `string` | The base class to provide. |
+
+#### Returns
+
+`Object`
+
+| Name | Type |
+| :------ | :------ |
+| `provide` | `InjectionToken`\<`string`\> |
+| `useValue` | `string` |
+
+**`See`**
+
+ - useModifier
+ - useModifierGroup
+
+#### Defined in
+
+[class/src/provide-base-class.ts:16](https://github.com/bynaryDE/angular-extensions/blob/e63ad47/libs/composables/class/src/provide-base-class.ts#L16)
+
+___
+
+### useClass
+
+▸ **useClass**(`className`, `options?`): `WritableSignal`\<`boolean`\>
+
+Adds the given class to the host element if set to true.
+
+#### Parameters
+
+| Name | Type | Description |
+| :------ | :------ | :------ |
+| `className` | `string` | The name of the class to toggle |
+| `options?` | [`IUseClassOptions`](../wiki/class.src.public-api.IUseClassOptions) | A set of options |
+
+#### Returns
+
+`WritableSignal`\<`boolean`\>
+
+**`Example`**
+
+```ts
+import { useClass } from '@bynary/composables/class';
+
+@Component({
+    selector: 'my-component'
+})
+class MyComponent {
+
+    isLoading = useClass('loading');
+}
+```
+```html
+<my-component></my-component>
+```
+
+will result in
+
+```html
+<my-component class="loading"></my-component>
+```
+
+#### Defined in
+
+[class/src/class.composable.ts:66](https://github.com/bynaryDE/angular-extensions/blob/e63ad47/libs/composables/class/src/class.composable.ts#L66)
+
+___
+
+### useClasses
+
+▸ **useClasses**(`initialValue?`): `WritableSignal`\<`string` \| `string`[]\>
+
+Creates a signal that binds its value as a set of classes on the host element.
+
+#### Parameters
+
+| Name | Type | Default value | Description |
+| :------ | :------ | :------ | :------ |
+| `initialValue` | [`ClassList`](../wiki/class.src.public-api#classlist) | `[]` | The initial value of the signal |
+
+#### Returns
+
+`WritableSignal`\<`string` \| `string`[]\>
+
+**`Example`**
+
+Default usage
+```ts
+import { useClasses } from '@bynary/composables/class';
+
+@Component({
+    selector: 'my-component'
+})
+class MyComponent {
+
+    classes = useClasses(['my-component', 'primary', 'focusable']);
+}
+```
+```html
+<my-component #myComponent></my-component>
+```
+
+will result in
+
+```html
+<my-component class="my-component primary focusable"></my-component>
+```
+
+**`Example`**
+
+String input
+You may also pass a string as the initial value. The string will be split by spaces and each part will be added as a class.
+Multiple spaces will be ignored.
+
+```ts
+const classes = useClasses('my-component primary    focusable');
+```
+
+**`Example`**
+
+Programmatically set the value
+
+By changing the value of the signal, you can add / remove classes programmatically.
+Each previously set class will be removed and the new classes will be added.
+Classes set form somewhere else (e.g. the template) will be untouched, except for ones that are contained in new or previous list.
+
+```ts
+import { useClasses } from '@bynary/composables/class';
+
+@Component({
+    selector: 'my-component',
+    host: {
+        class: 'my-component'
+    }
+})
+class MyComponent {
+
+    classes = useClasses('primary focusable'); // <my-component class="my-component primary focusable"></my-component>
+
+    changeClasses() {
+        this.classes.set('accent'); // <my-component class="my-component accent"></my-component>
+    }
+}
+```
+
+#### Defined in
+
+[class/src/classes.composable.ts:66](https://github.com/bynaryDE/angular-extensions/blob/e63ad47/libs/composables/class/src/classes.composable.ts#L66)
+
+___
+
+### useModifier
+
+▸ **useModifier**(`modifier`, `options?`): `WritableSignal`\<`boolean`\>
+
+Creates a signal that allows to toggle the given modifier class on the host element.
+
+#### Parameters
+
+| Name | Type | Description |
+| :------ | :------ | :------ |
+| `modifier` | `string` | The name of the modifier |
+| `options?` | [`IUseModifierOptions`](../wiki/class.src.public-api.IUseModifierOptions) | A set of [options](../wiki/class.src.public-api.IUseModifierOptions) |
+
+#### Returns
+
+`WritableSignal`\<`boolean`\>
+
+#### Defined in
+
+[class/src/modifier.composable.ts:195](https://github.com/bynaryDE/angular-extensions/blob/e63ad47/libs/composables/class/src/modifier.composable.ts#L195)
+
+___
+
+### useModifierGroup
+
+▸ **useModifierGroup**(`initialValue?`, `options?`): `WritableSignal`\<`undefined` \| ``null`` \| `string`\>
+
+Creates a signal that binds its value as a modifier class on the host element.
+
+#### Parameters
+
+| Name | Type | Description |
+| :------ | :------ | :------ |
+| `initialValue?` | `string` | The initial modifier |
+| `options?` | [`IBindModifierGroupOptions`](../wiki/class.src.public-api.IBindModifierGroupOptions) | A set of [options](../wiki/class.src.public-api.IBindModifierGroupOptions) |
+
+#### Returns
+
+`WritableSignal`\<`undefined` \| ``null`` \| `string`\>
+
+**`Example`**
+
+```ts
+import { useModifierGroup } from '@bynary/composables/class';
+
+@Component({
+    selector: 'my-component',
+    providers: [
+        provideBaseClass('my-component')
+    ]
+})
+class MyComponent {
+
+    color = useModifierGroup('red');
+}
+```
+
+will result in
+
+```html
+<my-component class="my-component my-component--red"></my-component>
+```
+
+a change of color will change the corresponding modifier class:
+
+```ts
+color.set('blue'); // <my-component class="my-component my-component--blue"></my-component>
+```
+
+#### Defined in
+
+[class/src/modifier-group.composable.ts:186](https://github.com/bynaryDE/angular-extensions/blob/e63ad47/libs/composables/class/src/modifier-group.composable.ts#L186)
