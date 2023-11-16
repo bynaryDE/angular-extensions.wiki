@@ -42,7 +42,7 @@ bindModifierGroup(color, { baseClass: 'my-button', applyBaseClass: false }); // 
 
 #### Defined in
 
-[class/src/modifier-group.composable.ts:50](https://github.com/bynaryDE/angular-extensions/blob/70669c1/libs/composables/class/src/modifier-group.composable.ts#L50)
+[class/src/modifier-group.composable.ts:50](https://github.com/bynaryDE/angular-extensions/blob/8dd9cbd/libs/composables/class/src/modifier-group.composable.ts#L50)
 
 ___
 
@@ -67,7 +67,7 @@ bindModifierGroup(color, { baseClass: 'my-button' }); // <my-component class="my
 
 #### Defined in
 
-[class/src/modifier-group.composable.ts:27](https://github.com/bynaryDE/angular-extensions/blob/70669c1/libs/composables/class/src/modifier-group.composable.ts#L27)
+[class/src/modifier-group.composable.ts:27](https://github.com/bynaryDE/angular-extensions/blob/8dd9cbd/libs/composables/class/src/modifier-group.composable.ts#L27)
 
 ___
 
@@ -95,4 +95,4 @@ useModifierGroup('primary', { baseClass: 'button', prefix: 'color' }); // <my-co
 
 #### Defined in
 
-[class/src/modifier-group.composable.ts:69](https://github.com/bynaryDE/angular-extensions/blob/70669c1/libs/composables/class/src/modifier-group.composable.ts#L69)
+[class/src/modifier-group.composable.ts:69](https://github.com/bynaryDE/angular-extensions/blob/8dd9cbd/libs/composables/class/src/modifier-group.composable.ts#L69)
