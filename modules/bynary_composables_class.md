@@ -1,33 +1,35 @@
-# Module: class/src/public-api
+[@bynary/composables](../README.md) / [Exports](../modules.md) / @bynary/composables/class
+
+# Module: @bynary/composables/class
 
 ## Table of contents
 
 ### Interfaces
 
-- [IBindModifierGroupOptions](../wiki/class.src.public-api.IBindModifierGroupOptions)
-- [IBindModifierOptions](../wiki/class.src.public-api.IBindModifierOptions)
-- [IUseClassOptions](../wiki/class.src.public-api.IUseClassOptions)
-- [IUseModifierOptions](../wiki/class.src.public-api.IUseModifierOptions)
+- [IBindModifierGroupOptions](../interfaces/bynary_composables_class.IBindModifierGroupOptions.md)
+- [IBindModifierOptions](../interfaces/bynary_composables_class.IBindModifierOptions.md)
+- [IUseClassOptions](../interfaces/bynary_composables_class.IUseClassOptions.md)
+- [IUseModifierOptions](../interfaces/bynary_composables_class.IUseModifierOptions.md)
 
 ### Type Aliases
 
-- [ClassList](../wiki/class.src.public-api#classlist)
+- [ClassList](bynary_composables_class.md#classlist)
 
 ### Variables
 
-- [BASE\_CLASS](../wiki/class.src.public-api#base_class)
+- [BASE\_CLASS](bynary_composables_class.md#base_class)
 
 ### Functions
 
-- [bindClass](../wiki/class.src.public-api#bindclass)
-- [bindClasses](../wiki/class.src.public-api#bindclasses)
-- [bindModifier](../wiki/class.src.public-api#bindmodifier)
-- [bindModifierGroup](../wiki/class.src.public-api#bindmodifiergroup)
-- [provideBaseClass](../wiki/class.src.public-api#providebaseclass)
-- [useClass](../wiki/class.src.public-api#useclass)
-- [useClasses](../wiki/class.src.public-api#useclasses)
-- [useModifier](../wiki/class.src.public-api#usemodifier)
-- [useModifierGroup](../wiki/class.src.public-api#usemodifiergroup)
+- [bindClass](bynary_composables_class.md#bindclass)
+- [bindClasses](bynary_composables_class.md#bindclasses)
+- [bindModifier](bynary_composables_class.md#bindmodifier)
+- [bindModifierGroup](bynary_composables_class.md#bindmodifiergroup)
+- [provideBaseClass](bynary_composables_class.md#providebaseclass)
+- [useClass](bynary_composables_class.md#useclass)
+- [useClasses](bynary_composables_class.md#useclasses)
+- [useModifier](bynary_composables_class.md#usemodifier)
+- [useModifierGroup](bynary_composables_class.md#usemodifiergroup)
 
 ## Type Aliases
 
@@ -37,7 +39,7 @@
 
 #### Defined in
 
-[class/src/classes.composable.ts:4](https://github.com/bynaryDE/angular-extensions/blob/e63ad47/libs/composables/class/src/classes.composable.ts#L4)
+[class/src/classes.composable.ts:4](https://github.com/bynaryDE/angular-extensions/blob/fe0b7cf/libs/composables/class/src/classes.composable.ts#L4)
 
 ## Variables
 
@@ -49,7 +51,7 @@ Injection token for providing a base CSS class.
 
 #### Defined in
 
-[class/src/provide-base-class.ts:6](https://github.com/bynaryDE/angular-extensions/blob/e63ad47/libs/composables/class/src/provide-base-class.ts#L6)
+[class/src/provide-base-class.ts:6](https://github.com/bynaryDE/angular-extensions/blob/fe0b7cf/libs/composables/class/src/provide-base-class.ts#L6)
 
 ## Functions
 
@@ -106,7 +108,7 @@ will result in
 
 #### Defined in
 
-[class/src/class.composable.ts:109](https://github.com/bynaryDE/angular-extensions/blob/e63ad47/libs/composables/class/src/class.composable.ts#L109)
+[class/src/class.composable.ts:109](https://github.com/bynaryDE/angular-extensions/blob/fe0b7cf/libs/composables/class/src/class.composable.ts#L109)
 
 ___
 
@@ -121,7 +123,7 @@ Will return the signal that has been passed in.
 
 | Name | Type |
 | :------ | :------ |
-| `T` | extends `Signal`\<``null`` \| [`ClassList`](../wiki/class.src.public-api#classlist)\> |
+| `T` | extends `Signal`\<``null`` \| [`ClassList`](bynary_composables_class.md#classlist)\> |
 
 #### Parameters
 
@@ -188,7 +190,7 @@ classesB.set([ 'a', 'b' ]); // <my-component class="baz a b"></my-component>
 
 #### Defined in
 
-[class/src/classes.composable.ts:128](https://github.com/bynaryDE/angular-extensions/blob/e63ad47/libs/composables/class/src/classes.composable.ts#L128)
+[class/src/classes.composable.ts:128](https://github.com/bynaryDE/angular-extensions/blob/fe0b7cf/libs/composables/class/src/classes.composable.ts#L128)
 
 ___
 
@@ -213,7 +215,7 @@ To learn more about modifier classes, see [BEM](https://getbem.com/naming/#modif
 | :------ | :------ | :------ |
 | `modifier` | `string` | The name of the modifier |
 | `apply` | `T` | The signal whose value should be bound |
-| `options?` | [`IBindModifierOptions`](../wiki/class.src.public-api.IBindModifierOptions) | A set of [options](../wiki/class.src.public-api.IBindModifierOptions) |
+| `options?` | [`IBindModifierOptions`](../interfaces/bynary_composables_class.IBindModifierOptions.md) | A set of [options](../interfaces/bynary_composables_class.IBindModifierOptions.md) |
 
 #### Returns
 
@@ -280,7 +282,7 @@ will result in
 
 #### Defined in
 
-[class/src/modifier.composable.ts:132](https://github.com/bynaryDE/angular-extensions/blob/e63ad47/libs/composables/class/src/modifier.composable.ts#L132)
+[class/src/modifier.composable.ts:132](https://github.com/bynaryDE/angular-extensions/blob/fe0b7cf/libs/composables/class/src/modifier.composable.ts#L132)
 
 ___
 
@@ -301,7 +303,7 @@ Binds the value of the given signal to the host element as a modifier class.
 | Name | Type | Description |
 | :------ | :------ | :------ |
 | `modifier` | `T` | The signal to bind |
-| `options?` | [`IBindModifierGroupOptions`](../wiki/class.src.public-api.IBindModifierGroupOptions) | A set of [options](../wiki/class.src.public-api.IBindModifierGroupOptions) |
+| `options?` | [`IBindModifierGroupOptions`](../interfaces/bynary_composables_class.IBindModifierGroupOptions.md) | A set of [options](../interfaces/bynary_composables_class.IBindModifierGroupOptions.md) |
 
 #### Returns
 
@@ -342,7 +344,7 @@ color.set('blue'); // <my-component class="my-component my-component--blue"></my
 
 #### Defined in
 
-[class/src/modifier-group.composable.ts:124](https://github.com/bynaryDE/angular-extensions/blob/e63ad47/libs/composables/class/src/modifier-group.composable.ts#L124)
+[class/src/modifier-group.composable.ts:124](https://github.com/bynaryDE/angular-extensions/blob/fe0b7cf/libs/composables/class/src/modifier-group.composable.ts#L124)
 
 ___
 
@@ -374,7 +376,7 @@ Provide a base CSS class that should be applied to a host.
 
 #### Defined in
 
-[class/src/provide-base-class.ts:16](https://github.com/bynaryDE/angular-extensions/blob/e63ad47/libs/composables/class/src/provide-base-class.ts#L16)
+[class/src/provide-base-class.ts:16](https://github.com/bynaryDE/angular-extensions/blob/fe0b7cf/libs/composables/class/src/provide-base-class.ts#L16)
 
 ___
 
@@ -389,7 +391,7 @@ Adds the given class to the host element if set to true.
 | Name | Type | Description |
 | :------ | :------ | :------ |
 | `className` | `string` | The name of the class to toggle |
-| `options?` | [`IUseClassOptions`](../wiki/class.src.public-api.IUseClassOptions) | A set of options |
+| `options?` | [`IUseClassOptions`](../interfaces/bynary_composables_class.IUseClassOptions.md) | A set of options |
 
 #### Returns
 
@@ -420,7 +422,7 @@ will result in
 
 #### Defined in
 
-[class/src/class.composable.ts:66](https://github.com/bynaryDE/angular-extensions/blob/e63ad47/libs/composables/class/src/class.composable.ts#L66)
+[class/src/class.composable.ts:66](https://github.com/bynaryDE/angular-extensions/blob/fe0b7cf/libs/composables/class/src/class.composable.ts#L66)
 
 ___
 
@@ -434,7 +436,7 @@ Creates a signal that binds its value as a set of classes on the host element.
 
 | Name | Type | Default value | Description |
 | :------ | :------ | :------ | :------ |
-| `initialValue` | [`ClassList`](../wiki/class.src.public-api#classlist) | `[]` | The initial value of the signal |
+| `initialValue` | [`ClassList`](bynary_composables_class.md#classlist) | `[]` | The initial value of the signal |
 
 #### Returns
 
@@ -503,7 +505,7 @@ class MyComponent {
 
 #### Defined in
 
-[class/src/classes.composable.ts:66](https://github.com/bynaryDE/angular-extensions/blob/e63ad47/libs/composables/class/src/classes.composable.ts#L66)
+[class/src/classes.composable.ts:66](https://github.com/bynaryDE/angular-extensions/blob/fe0b7cf/libs/composables/class/src/classes.composable.ts#L66)
 
 ___
 
@@ -518,7 +520,7 @@ Creates a signal that allows to toggle the given modifier class on the host elem
 | Name | Type | Description |
 | :------ | :------ | :------ |
 | `modifier` | `string` | The name of the modifier |
-| `options?` | [`IUseModifierOptions`](../wiki/class.src.public-api.IUseModifierOptions) | A set of [options](../wiki/class.src.public-api.IUseModifierOptions) |
+| `options?` | [`IUseModifierOptions`](../interfaces/bynary_composables_class.IUseModifierOptions.md) | A set of [options](../interfaces/bynary_composables_class.IUseModifierOptions.md) |
 
 #### Returns
 
@@ -526,7 +528,7 @@ Creates a signal that allows to toggle the given modifier class on the host elem
 
 #### Defined in
 
-[class/src/modifier.composable.ts:195](https://github.com/bynaryDE/angular-extensions/blob/e63ad47/libs/composables/class/src/modifier.composable.ts#L195)
+[class/src/modifier.composable.ts:195](https://github.com/bynaryDE/angular-extensions/blob/fe0b7cf/libs/composables/class/src/modifier.composable.ts#L195)
 
 ___
 
@@ -541,7 +543,7 @@ Creates a signal that binds its value as a modifier class on the host element.
 | Name | Type | Description |
 | :------ | :------ | :------ |
 | `initialValue?` | `string` | The initial modifier |
-| `options?` | [`IBindModifierGroupOptions`](../wiki/class.src.public-api.IBindModifierGroupOptions) | A set of [options](../wiki/class.src.public-api.IBindModifierGroupOptions) |
+| `options?` | [`IBindModifierGroupOptions`](../interfaces/bynary_composables_class.IBindModifierGroupOptions.md) | A set of [options](../interfaces/bynary_composables_class.IBindModifierGroupOptions.md) |
 
 #### Returns
 
@@ -578,4 +580,4 @@ color.set('blue'); // <my-component class="my-component my-component--blue"></my
 
 #### Defined in
 
-[class/src/modifier-group.composable.ts:186](https://github.com/bynaryDE/angular-extensions/blob/e63ad47/libs/composables/class/src/modifier-group.composable.ts#L186)
+[class/src/modifier-group.composable.ts:186](https://github.com/bynaryDE/angular-extensions/blob/fe0b7cf/libs/composables/class/src/modifier-group.composable.ts#L186)

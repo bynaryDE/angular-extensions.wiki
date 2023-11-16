@@ -1,20 +1,22 @@
-# Module: attribute/src/public-api
+[@bynary/composables](../README.md) / [Exports](../modules.md) / @bynary/composables/attribute
+
+# Module: @bynary/composables/attribute
 
 ## Table of contents
 
 ### Interfaces
 
-- [IBindAttributeOptions](../wiki/attribute.src.public-api.IBindAttributeOptions)
-- [IBindBooleanAttributeOptions](../wiki/attribute.src.public-api.IBindBooleanAttributeOptions)
-- [IUseAttributeOptions](../wiki/attribute.src.public-api.IUseAttributeOptions)
-- [IUseBooleanAttributeOptions](../wiki/attribute.src.public-api.IUseBooleanAttributeOptions)
+- [IBindAttributeOptions](../interfaces/bynary_composables_attribute.IBindAttributeOptions.md)
+- [IBindBooleanAttributeOptions](../interfaces/bynary_composables_attribute.IBindBooleanAttributeOptions.md)
+- [IUseAttributeOptions](../interfaces/bynary_composables_attribute.IUseAttributeOptions.md)
+- [IUseBooleanAttributeOptions](../interfaces/bynary_composables_attribute.IUseBooleanAttributeOptions.md)
 
 ### Functions
 
-- [bindAttribute](../wiki/attribute.src.public-api#bindattribute)
-- [bindBooleanAttribute](../wiki/attribute.src.public-api#bindbooleanattribute)
-- [useAttribute](../wiki/attribute.src.public-api#useattribute)
-- [useBooleanAttribute](../wiki/attribute.src.public-api#usebooleanattribute)
+- [bindAttribute](bynary_composables_attribute.md#bindattribute)
+- [bindBooleanAttribute](bynary_composables_attribute.md#bindbooleanattribute)
+- [useAttribute](bynary_composables_attribute.md#useattribute)
+- [useBooleanAttribute](bynary_composables_attribute.md#usebooleanattribute)
 
 ## Functions
 
@@ -22,7 +24,7 @@
 
 ▸ **bindAttribute**\<`T`\>(`attributeName`, `value`, `options?`): `T`
 
-Binds an attribute to the host element. Similar to `useAttribute`, but accepts a signal as an input instead of creating a new one and won't read the value from the template.
+Binds an attribute to the host element or a different target element. Similar to `useAttribute`, but accepts a signal as an input instead of creating a new one and won't read the value from the template.
 Will return the signal that has been passed in.
 
 #### Type parameters
@@ -37,7 +39,7 @@ Will return the signal that has been passed in.
 | :------ | :------ | :------ |
 | `attributeName` | `string` | The name of the attribute |
 | `value` | `T` | The signal whose value should be bound |
-| `options?` | [`IBindAttributeOptions`](../wiki/attribute.src.public-api.IBindAttributeOptions) | A set of [options](../wiki/attribute.src.public-api.IBindAttributeOptions) |
+| `options?` | [`IBindAttributeOptions`](../interfaces/bynary_composables_attribute.IBindAttributeOptions.md) | A set of [options](../interfaces/bynary_composables_attribute.IBindAttributeOptions.md) |
 
 #### Returns
 
@@ -69,7 +71,7 @@ will result in
 
 #### Defined in
 
-[attribute/src/attribute.composable.ts:253](https://github.com/bynaryDE/angular-extensions/blob/e63ad47/libs/composables/attribute/src/attribute.composable.ts#L253)
+[attribute/src/attribute.composable.ts:253](https://github.com/bynaryDE/angular-extensions/blob/fe0b7cf/libs/composables/attribute/src/attribute.composable.ts#L253)
 
 ___
 
@@ -77,7 +79,7 @@ ___
 
 ▸ **bindBooleanAttribute**\<`T`\>(`attributeName`, `value`, `options?`): `T`
 
-Binds the value of the given signal as a boolean attribute on the host element.
+Binds the value of the given signal as a boolean attribute on the host element or a different target element.
 
 #### Type parameters
 
@@ -91,7 +93,7 @@ Binds the value of the given signal as a boolean attribute on the host element.
 | :------ | :------ | :------ |
 | `attributeName` | `string` | The name of the attribute |
 | `value` | `T` | The signal to bind |
-| `options?` | [`IBindBooleanAttributeOptions`](../wiki/attribute.src.public-api.IBindBooleanAttributeOptions) | A set of [options](../wiki/attribute.src.public-api.IBindBooleanAttributeOptions) |
+| `options?` | [`IBindBooleanAttributeOptions`](../interfaces/bynary_composables_attribute.IBindBooleanAttributeOptions.md) | A set of [options](../interfaces/bynary_composables_attribute.IBindBooleanAttributeOptions.md) |
 
 #### Returns
 
@@ -117,7 +119,7 @@ class MyComponent {
 
 #### Defined in
 
-[attribute/src/boolean-attribute.composable.ts:198](https://github.com/bynaryDE/angular-extensions/blob/e63ad47/libs/composables/attribute/src/boolean-attribute.composable.ts#L198)
+[attribute/src/boolean-attribute.composable.ts:198](https://github.com/bynaryDE/angular-extensions/blob/fe0b7cf/libs/composables/attribute/src/boolean-attribute.composable.ts#L198)
 
 ___
 
@@ -125,14 +127,14 @@ ___
 
 ▸ **useAttribute**(`attributeName`, `options?`): `WritableSignal`\<`string` \| ``null`` \| `undefined`\>
 
-Creates a signal that binds its value as an attribute on the host element.
+Creates a signal that binds its value as an attribute on the host element or a different target element.
 
 #### Parameters
 
 | Name | Type | Description |
 | :------ | :------ | :------ |
 | `attributeName` | `string` | The name of the attribute |
-| `options?` | [`IUseAttributeOptions`](../wiki/attribute.src.public-api.IUseAttributeOptions) | A set of [options](../wiki/attribute.src.public-api.IUseAttributeOptions) |
+| `options?` | [`IUseAttributeOptions`](../interfaces/bynary_composables_attribute.IUseAttributeOptions.md) | A set of [options](../interfaces/bynary_composables_attribute.IUseAttributeOptions.md) |
 
 #### Returns
 
@@ -204,7 +206,7 @@ programmatically set value
 
 #### Defined in
 
-[attribute/src/attribute.composable.ts:203](https://github.com/bynaryDE/angular-extensions/blob/e63ad47/libs/composables/attribute/src/attribute.composable.ts#L203)
+[attribute/src/attribute.composable.ts:203](https://github.com/bynaryDE/angular-extensions/blob/fe0b7cf/libs/composables/attribute/src/attribute.composable.ts#L203)
 
 ___
 
@@ -212,14 +214,14 @@ ___
 
 ▸ **useBooleanAttribute**(`attributeName`, `options?`): `WritableSignal`\<`undefined` \| `boolean`\>
 
-Creates a signal that binds its value as a boolean attribute on the host element.
+Creates a signal that binds its value as a boolean attribute on the host element or a different target element.
 
 #### Parameters
 
 | Name | Type | Description |
 | :------ | :------ | :------ |
 | `attributeName` | `string` | The name of the attribute |
-| `options?` | [`IUseBooleanAttributeOptions`](../wiki/attribute.src.public-api.IUseBooleanAttributeOptions) | A set of [options](../wiki/attribute.src.public-api.IUseBooleanAttributeOptions) |
+| `options?` | [`IUseBooleanAttributeOptions`](../interfaces/bynary_composables_attribute.IUseBooleanAttributeOptions.md) | A set of [options](../interfaces/bynary_composables_attribute.IUseBooleanAttributeOptions.md) |
 
 #### Returns
 
@@ -241,4 +243,4 @@ class MyComponent {
 
 #### Defined in
 
-[attribute/src/boolean-attribute.composable.ts:159](https://github.com/bynaryDE/angular-extensions/blob/e63ad47/libs/composables/attribute/src/boolean-attribute.composable.ts#L159)
+[attribute/src/boolean-attribute.composable.ts:159](https://github.com/bynaryDE/angular-extensions/blob/fe0b7cf/libs/composables/attribute/src/boolean-attribute.composable.ts#L159)

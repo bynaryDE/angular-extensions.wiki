@@ -1,12 +1,14 @@
+[@bynary/composables](../README.md) / [Exports](../modules.md) / [@bynary/composables/class](../modules/bynary_composables_class.md) / IUseModifierOptions
+
 # Interface: IUseModifierOptions
 
-[class/src/public-api](../wiki/class.src.public-api).IUseModifierOptions
+[@bynary/composables/class](../modules/bynary_composables_class.md).IUseModifierOptions
 
-A set of options for [useModifier](../wiki/class.src.public-api#usemodifier)
+A set of options for [useModifier](../modules/bynary_composables_class.md#usemodifier)
 
 ## Hierarchy
 
-- [`IBindModifierOptions`](../wiki/class.src.public-api.IBindModifierOptions)
+- [`IBindModifierOptions`](bynary_composables_class.IBindModifierOptions.md)
 
   ↳ **`IUseModifierOptions`**
 
@@ -14,9 +16,9 @@ A set of options for [useModifier](../wiki/class.src.public-api#usemodifier)
 
 ### Properties
 
-- [applyBaseClass](../wiki/class.src.public-api.IUseModifierOptions#applybaseclass)
-- [baseClass](../wiki/class.src.public-api.IUseModifierOptions#baseclass)
-- [initialValue](../wiki/class.src.public-api.IUseModifierOptions#initialvalue)
+- [applyBaseClass](bynary_composables_class.IUseModifierOptions.md#applybaseclass)
+- [baseClass](bynary_composables_class.IUseModifierOptions.md#baseclass)
+- [initialValue](bynary_composables_class.IUseModifierOptions.md#initialvalue)
 
 ## Properties
 
@@ -48,11 +50,11 @@ bindModifier('is-loading', isLoading, { baseClass: 'my-component', applyBaseClas
 
 #### Inherited from
 
-[IBindModifierOptions](../wiki/class.src.public-api.IBindModifierOptions).[applyBaseClass](../wiki/class.src.public-api.IBindModifierOptions#applybaseclass)
+[IBindModifierOptions](bynary_composables_class.IBindModifierOptions.md).[applyBaseClass](bynary_composables_class.IBindModifierOptions.md#applybaseclass)
 
 #### Defined in
 
-[class/src/modifier.composable.ts:50](https://github.com/bynaryDE/angular-extensions/blob/e63ad47/libs/composables/class/src/modifier.composable.ts#L50)
+[class/src/modifier.composable.ts:50](https://github.com/bynaryDE/angular-extensions/blob/fe0b7cf/libs/composables/class/src/modifier.composable.ts#L50)
 
 ___
 
@@ -62,8 +64,8 @@ ___
 
 The base class. There is usually one base class per component.
 
-While you're always able to explicitly set a base class vie the options, it's recommended to use the [provideBaseClass](../wiki/class.src.public-api#providebaseclass) function to provide the base class to the component.
-Especially, when using [useModifier](../wiki/class.src.public-api#usemodifier)/[bindModifier](../wiki/class.src.public-api#bindmodifier) or [useModifierGroup](../wiki/class.src.public-api#usemodifiergroup)/[bindModifierGroup](../wiki/class.src.public-api#bindmodifiergroup) multiple times in one directive or component.
+While you're always able to explicitly set a base class vie the options, it's recommended to use the [provideBaseClass](../modules/bynary_composables_class.md#providebaseclass) function to provide the base class to the component.
+Especially, when using [useModifier](../modules/bynary_composables_class.md#usemodifier)/[bindModifier](../modules/bynary_composables_class.md#bindmodifier) or [useModifierGroup](../modules/bynary_composables_class.md#usemodifiergroup)/[bindModifierGroup](../modules/bynary_composables_class.md#bindmodifiergroup) multiple times in one directive or component.
 
 WARNING: If you don't provide a base class either via `options.baseClass` or via `provideBaseClass`, an error will be thrown!
 
@@ -77,11 +79,11 @@ bindModifier('is-loading', isLoading, { baseClass: 'my-button' }); // <my-compon
 
 #### Inherited from
 
-[IBindModifierOptions](../wiki/class.src.public-api.IBindModifierOptions).[baseClass](../wiki/class.src.public-api.IBindModifierOptions#baseclass)
+[IBindModifierOptions](bynary_composables_class.IBindModifierOptions.md).[baseClass](bynary_composables_class.IBindModifierOptions.md#baseclass)
 
 #### Defined in
 
-[class/src/modifier.composable.ts:27](https://github.com/bynaryDE/angular-extensions/blob/e63ad47/libs/composables/class/src/modifier.composable.ts#L27)
+[class/src/modifier.composable.ts:27](https://github.com/bynaryDE/angular-extensions/blob/fe0b7cf/libs/composables/class/src/modifier.composable.ts#L27)
 
 ___
 
@@ -111,4 +113,4 @@ const isLoading = useModifier('is-loading', { initialValue: false }); // <my-com
 
 #### Defined in
 
-[class/src/modifier.composable.ts:175](https://github.com/bynaryDE/angular-extensions/blob/e63ad47/libs/composables/class/src/modifier.composable.ts#L175)
+[class/src/modifier.composable.ts:175](https://github.com/bynaryDE/angular-extensions/blob/fe0b7cf/libs/composables/class/src/modifier.composable.ts#L175)
