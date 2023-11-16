@@ -9,4 +9,3 @@
 - [@bynary/composables/observer](../wiki/@bynary.composables.observer)
 - [@bynary/composables/storage](../wiki/@bynary.composables.storage)
 - [@bynary/composables/title](../wiki/@bynary.composables.title)
-- [src](../wiki/src)

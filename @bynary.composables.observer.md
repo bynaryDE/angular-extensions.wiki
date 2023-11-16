@@ -29,7 +29,7 @@
 
 #### Defined in
 
-[observer/src/color-scheme.composable.ts:5](https://github.com/bynaryDE/angular-extensions/blob/9fc5632/libs/composables/observer/src/color-scheme.composable.ts#L5)
+[observer/src/color-scheme.composable.ts:5](https://github.com/bynaryDE/angular-extensions/blob/70669c1/libs/composables/observer/src/color-scheme.composable.ts#L5)
 
 ## Functions
 
@@ -49,7 +49,7 @@
 
 #### Defined in
 
-[observer/src/activate.composable.ts:11](https://github.com/bynaryDE/angular-extensions/blob/9fc5632/libs/composables/observer/src/activate.composable.ts#L11)
+[observer/src/activate.composable.ts:11](https://github.com/bynaryDE/angular-extensions/blob/70669c1/libs/composables/observer/src/activate.composable.ts#L11)
 
 ___
 
@@ -69,7 +69,7 @@ ___
 
 #### Defined in
 
-[observer/src/activate.composable.ts:22](https://github.com/bynaryDE/angular-extensions/blob/9fc5632/libs/composables/observer/src/activate.composable.ts#L22)
+[observer/src/activate.composable.ts:22](https://github.com/bynaryDE/angular-extensions/blob/70669c1/libs/composables/observer/src/activate.composable.ts#L22)
 
 ___
 
@@ -89,7 +89,7 @@ ___
 
 #### Defined in
 
-[observer/src/breakpoint.composable.ts:6](https://github.com/bynaryDE/angular-extensions/blob/9fc5632/libs/composables/observer/src/breakpoint.composable.ts#L6)
+[observer/src/breakpoint.composable.ts:6](https://github.com/bynaryDE/angular-extensions/blob/70669c1/libs/composables/observer/src/breakpoint.composable.ts#L6)
 
 ___
 
@@ -122,7 +122,7 @@ A set of signals to handle the color scheme
 
 #### Defined in
 
-[observer/src/color-scheme.composable.ts:44](https://github.com/bynaryDE/angular-extensions/blob/9fc5632/libs/composables/observer/src/color-scheme.composable.ts#L44)
+[observer/src/color-scheme.composable.ts:44](https://github.com/bynaryDE/angular-extensions/blob/70669c1/libs/composables/observer/src/color-scheme.composable.ts#L44)
 
 ___
 
@@ -144,7 +144,7 @@ Creates a signal that emits the current directionality
 
 #### Defined in
 
-[observer/src/directionality.composable.ts:25](https://github.com/bynaryDE/angular-extensions/blob/9fc5632/libs/composables/observer/src/directionality.composable.ts#L25)
+[observer/src/directionality.composable.ts:25](https://github.com/bynaryDE/angular-extensions/blob/70669c1/libs/composables/observer/src/directionality.composable.ts#L25)
 
 ___
 
@@ -175,7 +175,7 @@ Creates a signal that emits events from the given target
 
 #### Defined in
 
-[observer/src/event.composable.ts:12](https://github.com/bynaryDE/angular-extensions/blob/9fc5632/libs/composables/observer/src/event.composable.ts#L12)
+[observer/src/event.composable.ts:12](https://github.com/bynaryDE/angular-extensions/blob/70669c1/libs/composables/observer/src/event.composable.ts#L12)
 
 ___
 
@@ -197,7 +197,7 @@ Returns a signal that emits when the given media query matches
 
 #### Defined in
 
-[observer/src/media-query.composable.ts:10](https://github.com/bynaryDE/angular-extensions/blob/9fc5632/libs/composables/observer/src/media-query.composable.ts#L10)
+[observer/src/media-query.composable.ts:10](https://github.com/bynaryDE/angular-extensions/blob/70669c1/libs/composables/observer/src/media-query.composable.ts#L10)
 
 ___
 
@@ -213,4 +213,4 @@ Returns the preferred color scheme of the user
 
 #### Defined in
 
-[observer/src/color-scheme.composable.ts:20](https://github.com/bynaryDE/angular-extensions/blob/9fc5632/libs/composables/observer/src/color-scheme.composable.ts#L20)
+[observer/src/color-scheme.composable.ts:20](https://github.com/bynaryDE/angular-extensions/blob/70669c1/libs/composables/observer/src/color-scheme.composable.ts#L20)

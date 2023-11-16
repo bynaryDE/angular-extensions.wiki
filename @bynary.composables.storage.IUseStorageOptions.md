@@ -29,7 +29,7 @@
 
 #### Defined in
 
-[storage/src/use-storage.composable.ts:6](https://github.com/bynaryDE/angular-extensions/blob/9fc5632/libs/composables/storage/src/use-storage.composable.ts#L6)
+[storage/src/use-storage.composable.ts:6](https://github.com/bynaryDE/angular-extensions/blob/70669c1/libs/composables/storage/src/use-storage.composable.ts#L6)
 
 ___
 
@@ -43,4 +43,4 @@ IStorageOptions.storage
 
 #### Defined in
 
-[storage/src/models/storage-options.interface.ts:2](https://github.com/bynaryDE/angular-extensions/blob/9fc5632/libs/composables/storage/src/models/storage-options.interface.ts#L2)
+[storage/src/models/storage-options.interface.ts:2](https://github.com/bynaryDE/angular-extensions/blob/70669c1/libs/composables/storage/src/models/storage-options.interface.ts#L2)
