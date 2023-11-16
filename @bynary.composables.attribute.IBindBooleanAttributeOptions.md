@@ -1,24 +1,22 @@
-[@bynary/composables](../README.md) / [Exports](../modules.md) / [@bynary/composables/attribute](../modules/bynary_composables_attribute.md) / IBindBooleanAttributeOptions
-
 # Interface: IBindBooleanAttributeOptions
 
-[@bynary/composables/attribute](../modules/bynary_composables_attribute.md).IBindBooleanAttributeOptions
+[@bynary/composables/attribute](../wiki/@bynary.composables.attribute).IBindBooleanAttributeOptions
 
-A set of options for [bindBooleanAttribute](../modules/bynary_composables_attribute.md#bindbooleanattribute)
+A set of options for [bindBooleanAttribute](../wiki/@bynary.composables.attribute#bindbooleanattribute)
 
 ## Hierarchy
 
 - **`IBindBooleanAttributeOptions`**
 
-  ↳ [`IUseBooleanAttributeOptions`](bynary_composables_attribute.IUseBooleanAttributeOptions.md)
+  ↳ [`IUseBooleanAttributeOptions`](../wiki/@bynary.composables.attribute.IUseBooleanAttributeOptions)
 
 ## Table of contents
 
 ### Properties
 
-- [defaultValue](bynary_composables_attribute.IBindBooleanAttributeOptions.md#defaultvalue)
-- [namespace](bynary_composables_attribute.IBindBooleanAttributeOptions.md#namespace)
-- [target](bynary_composables_attribute.IBindBooleanAttributeOptions.md#target)
+- [defaultValue](../wiki/@bynary.composables.attribute.IBindBooleanAttributeOptions#defaultvalue)
+- [namespace](../wiki/@bynary.composables.attribute.IBindBooleanAttributeOptions#namespace)
+- [target](../wiki/@bynary.composables.attribute.IBindBooleanAttributeOptions#target)
 
 ## Properties
 
@@ -68,7 +66,7 @@ will result in
 
 #### Defined in
 
-[attribute/src/boolean-attribute.composable.ts:67](https://github.com/bynaryDE/angular-extensions/blob/fe0b7cf/libs/composables/attribute/src/boolean-attribute.composable.ts#L67)
+[attribute/src/boolean-attribute.composable.ts:67](https://github.com/bynaryDE/angular-extensions/blob/717fdcd/libs/composables/attribute/src/boolean-attribute.composable.ts#L67)
 
 ___
 
@@ -97,7 +95,7 @@ will result in
 
 #### Defined in
 
-[attribute/src/boolean-attribute.composable.ts:28](https://github.com/bynaryDE/angular-extensions/blob/fe0b7cf/libs/composables/attribute/src/boolean-attribute.composable.ts#L28)
+[attribute/src/boolean-attribute.composable.ts:28](https://github.com/bynaryDE/angular-extensions/blob/717fdcd/libs/composables/attribute/src/boolean-attribute.composable.ts#L28)
 
 ___
 
@@ -118,4 +116,4 @@ bindBooleanAttribute('disabled', isDisabled, { target: document.body });
 
 #### Defined in
 
-[attribute/src/boolean-attribute.composable.ts:80](https://github.com/bynaryDE/angular-extensions/blob/fe0b7cf/libs/composables/attribute/src/boolean-attribute.composable.ts#L80)
+[attribute/src/boolean-attribute.composable.ts:80](https://github.com/bynaryDE/angular-extensions/blob/717fdcd/libs/composables/attribute/src/boolean-attribute.composable.ts#L80)

@@ -1,14 +1,12 @@
-[@bynary/composables](../README.md) / [Exports](../modules.md) / [@bynary/composables/attribute](../modules/bynary_composables_attribute.md) / IUseAttributeOptions
-
 # Interface: IUseAttributeOptions
 
-[@bynary/composables/attribute](../modules/bynary_composables_attribute.md).IUseAttributeOptions
+[@bynary/composables/attribute](../wiki/@bynary.composables.attribute).IUseAttributeOptions
 
-A set of options for [useAttribute](../modules/bynary_composables_attribute.md#useattribute)
+A set of options for [useAttribute](../wiki/@bynary.composables.attribute#useattribute)
 
 ## Hierarchy
 
-- [`IBindAttributeOptions`](bynary_composables_attribute.IBindAttributeOptions.md)
+- [`IBindAttributeOptions`](../wiki/@bynary.composables.attribute.IBindAttributeOptions)
 
   ↳ **`IUseAttributeOptions`**
 
@@ -16,10 +14,10 @@ A set of options for [useAttribute](../modules/bynary_composables_attribute.md#u
 
 ### Properties
 
-- [defaultValue](bynary_composables_attribute.IUseAttributeOptions.md#defaultvalue)
-- [initialValue](bynary_composables_attribute.IUseAttributeOptions.md#initialvalue)
-- [namespace](bynary_composables_attribute.IUseAttributeOptions.md#namespace)
-- [target](bynary_composables_attribute.IUseAttributeOptions.md#target)
+- [defaultValue](../wiki/@bynary.composables.attribute.IUseAttributeOptions#defaultvalue)
+- [initialValue](../wiki/@bynary.composables.attribute.IUseAttributeOptions#initialvalue)
+- [namespace](../wiki/@bynary.composables.attribute.IUseAttributeOptions#namespace)
+- [target](../wiki/@bynary.composables.attribute.IUseAttributeOptions#target)
 
 ## Properties
 
@@ -67,11 +65,11 @@ will result in
 
 #### Inherited from
 
-[IBindAttributeOptions](bynary_composables_attribute.IBindAttributeOptions.md).[defaultValue](bynary_composables_attribute.IBindAttributeOptions.md#defaultvalue)
+[IBindAttributeOptions](../wiki/@bynary.composables.attribute.IBindAttributeOptions).[defaultValue](../wiki/@bynary.composables.attribute.IBindAttributeOptions#defaultvalue)
 
 #### Defined in
 
-[attribute/src/attribute.composable.ts:65](https://github.com/bynaryDE/angular-extensions/blob/fe0b7cf/libs/composables/attribute/src/attribute.composable.ts#L65)
+[attribute/src/attribute.composable.ts:65](https://github.com/bynaryDE/angular-extensions/blob/717fdcd/libs/composables/attribute/src/attribute.composable.ts#L65)
 
 ___
 
@@ -99,7 +97,7 @@ will result in
 
 #### Defined in
 
-[attribute/src/attribute.composable.ts:109](https://github.com/bynaryDE/angular-extensions/blob/fe0b7cf/libs/composables/attribute/src/attribute.composable.ts#L109)
+[attribute/src/attribute.composable.ts:109](https://github.com/bynaryDE/angular-extensions/blob/717fdcd/libs/composables/attribute/src/attribute.composable.ts#L109)
 
 ___
 
@@ -130,11 +128,11 @@ will result in
 
 #### Inherited from
 
-[IBindAttributeOptions](bynary_composables_attribute.IBindAttributeOptions.md).[namespace](bynary_composables_attribute.IBindAttributeOptions.md#namespace)
+[IBindAttributeOptions](../wiki/@bynary.composables.attribute.IBindAttributeOptions).[namespace](../wiki/@bynary.composables.attribute.IBindAttributeOptions#namespace)
 
 #### Defined in
 
-[attribute/src/attribute.composable.ts:28](https://github.com/bynaryDE/angular-extensions/blob/fe0b7cf/libs/composables/attribute/src/attribute.composable.ts#L28)
+[attribute/src/attribute.composable.ts:28](https://github.com/bynaryDE/angular-extensions/blob/717fdcd/libs/composables/attribute/src/attribute.composable.ts#L28)
 
 ___
 
@@ -160,8 +158,8 @@ class MyComponent {
 
 #### Inherited from
 
-[IBindAttributeOptions](bynary_composables_attribute.IBindAttributeOptions.md).[target](bynary_composables_attribute.IBindAttributeOptions.md#target)
+[IBindAttributeOptions](../wiki/@bynary.composables.attribute.IBindAttributeOptions).[target](../wiki/@bynary.composables.attribute.IBindAttributeOptions#target)
 
 #### Defined in
 
-[attribute/src/attribute.composable.ts:83](https://github.com/bynaryDE/angular-extensions/blob/fe0b7cf/libs/composables/attribute/src/attribute.composable.ts#L83)
+[attribute/src/attribute.composable.ts:83](https://github.com/bynaryDE/angular-extensions/blob/717fdcd/libs/composables/attribute/src/attribute.composable.ts#L83)

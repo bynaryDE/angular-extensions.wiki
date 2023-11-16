@@ -1,5 +1,3 @@
-@bynary/composables / [Exports](modules.md)
-
 # Angular Extensions
 
 This workspace contains a set of libraries to help you build Angular applications faster.

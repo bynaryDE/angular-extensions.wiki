@@ -1,27 +1,25 @@
-[@bynary/composables](../README.md) / [Exports](../modules.md) / @bynary/composables/observer
-
 # Module: @bynary/composables/observer
 
 ## Table of contents
 
 ### Interfaces
 
-- [IUseDirectionalityOptions](../interfaces/bynary_composables_observer.IUseDirectionalityOptions.md)
+- [IUseDirectionalityOptions](../wiki/@bynary.composables.observer.IUseDirectionalityOptions)
 
 ### Type Aliases
 
-- [ColorScheme](bynary_composables_observer.md#colorscheme)
+- [ColorScheme](../wiki/@bynary.composables.observer#colorscheme)
 
 ### Functions
 
-- [useActivate](bynary_composables_observer.md#useactivate)
-- [useActivateSignal](bynary_composables_observer.md#useactivatesignal)
-- [useBreakpoint](bynary_composables_observer.md#usebreakpoint)
-- [useColorScheme](bynary_composables_observer.md#usecolorscheme)
-- [useDirectionality](bynary_composables_observer.md#usedirectionality)
-- [useEvent](bynary_composables_observer.md#useevent)
-- [useMediaQuery](bynary_composables_observer.md#usemediaquery)
-- [usePreferredColorScheme](bynary_composables_observer.md#usepreferredcolorscheme)
+- [useActivate](../wiki/@bynary.composables.observer#useactivate)
+- [useActivateSignal](../wiki/@bynary.composables.observer#useactivatesignal)
+- [useBreakpoint](../wiki/@bynary.composables.observer#usebreakpoint)
+- [useColorScheme](../wiki/@bynary.composables.observer#usecolorscheme)
+- [useDirectionality](../wiki/@bynary.composables.observer#usedirectionality)
+- [useEvent](../wiki/@bynary.composables.observer#useevent)
+- [useMediaQuery](../wiki/@bynary.composables.observer#usemediaquery)
+- [usePreferredColorScheme](../wiki/@bynary.composables.observer#usepreferredcolorscheme)
 
 ## Type Aliases
 
@@ -31,7 +29,7 @@
 
 #### Defined in
 
-[observer/src/color-scheme.composable.ts:5](https://github.com/bynaryDE/angular-extensions/blob/fe0b7cf/libs/composables/observer/src/color-scheme.composable.ts#L5)
+[observer/src/color-scheme.composable.ts:5](https://github.com/bynaryDE/angular-extensions/blob/717fdcd/libs/composables/observer/src/color-scheme.composable.ts#L5)
 
 ## Functions
 
@@ -51,7 +49,7 @@
 
 #### Defined in
 
-[observer/src/activate.composable.ts:11](https://github.com/bynaryDE/angular-extensions/blob/fe0b7cf/libs/composables/observer/src/activate.composable.ts#L11)
+[observer/src/activate.composable.ts:11](https://github.com/bynaryDE/angular-extensions/blob/717fdcd/libs/composables/observer/src/activate.composable.ts#L11)
 
 ___
 
@@ -71,7 +69,7 @@ ___
 
 #### Defined in
 
-[observer/src/activate.composable.ts:22](https://github.com/bynaryDE/angular-extensions/blob/fe0b7cf/libs/composables/observer/src/activate.composable.ts#L22)
+[observer/src/activate.composable.ts:22](https://github.com/bynaryDE/angular-extensions/blob/717fdcd/libs/composables/observer/src/activate.composable.ts#L22)
 
 ___
 
@@ -91,7 +89,7 @@ ___
 
 #### Defined in
 
-[observer/src/breakpoint.composable.ts:6](https://github.com/bynaryDE/angular-extensions/blob/fe0b7cf/libs/composables/observer/src/breakpoint.composable.ts#L6)
+[observer/src/breakpoint.composable.ts:6](https://github.com/bynaryDE/angular-extensions/blob/717fdcd/libs/composables/observer/src/breakpoint.composable.ts#L6)
 
 ___
 
@@ -118,13 +116,13 @@ A set of signals to handle the color scheme
 
 | Name | Type |
 | :------ | :------ |
-| `preferred` | `Signal`\<``null`` \| [`ColorScheme`](bynary_composables_observer.md#colorscheme)\> |
-| `resolved` | `Signal`\<``null`` \| [`ColorScheme`](bynary_composables_observer.md#colorscheme)\> |
-| `store` | `WritableSignal`\<``null`` \| [`ColorScheme`](bynary_composables_observer.md#colorscheme)\> |
+| `preferred` | `Signal`\<``null`` \| [`ColorScheme`](../wiki/@bynary.composables.observer#colorscheme)\> |
+| `resolved` | `Signal`\<``null`` \| [`ColorScheme`](../wiki/@bynary.composables.observer#colorscheme)\> |
+| `store` | `WritableSignal`\<``null`` \| [`ColorScheme`](../wiki/@bynary.composables.observer#colorscheme)\> |
 
 #### Defined in
 
-[observer/src/color-scheme.composable.ts:44](https://github.com/bynaryDE/angular-extensions/blob/fe0b7cf/libs/composables/observer/src/color-scheme.composable.ts#L44)
+[observer/src/color-scheme.composable.ts:44](https://github.com/bynaryDE/angular-extensions/blob/717fdcd/libs/composables/observer/src/color-scheme.composable.ts#L44)
 
 ___
 
@@ -138,7 +136,7 @@ Creates a signal that emits the current directionality
 
 | Name | Type | Description |
 | :------ | :------ | :------ |
-| `options?` | [`IUseDirectionalityOptions`](../interfaces/bynary_composables_observer.IUseDirectionalityOptions.md) | A set of [options](../interfaces/bynary_composables_observer.IUseDirectionalityOptions.md) |
+| `options?` | [`IUseDirectionalityOptions`](../wiki/@bynary.composables.observer.IUseDirectionalityOptions) | A set of [options](../wiki/@bynary.composables.observer.IUseDirectionalityOptions) |
 
 #### Returns
 
@@ -146,7 +144,7 @@ Creates a signal that emits the current directionality
 
 #### Defined in
 
-[observer/src/directionality.composable.ts:25](https://github.com/bynaryDE/angular-extensions/blob/fe0b7cf/libs/composables/observer/src/directionality.composable.ts#L25)
+[observer/src/directionality.composable.ts:25](https://github.com/bynaryDE/angular-extensions/blob/717fdcd/libs/composables/observer/src/directionality.composable.ts#L25)
 
 ___
 
@@ -177,7 +175,7 @@ Creates a signal that emits events from the given target
 
 #### Defined in
 
-[observer/src/event.composable.ts:12](https://github.com/bynaryDE/angular-extensions/blob/fe0b7cf/libs/composables/observer/src/event.composable.ts#L12)
+[observer/src/event.composable.ts:12](https://github.com/bynaryDE/angular-extensions/blob/717fdcd/libs/composables/observer/src/event.composable.ts#L12)
 
 ___
 
@@ -199,20 +197,20 @@ Returns a signal that emits when the given media query matches
 
 #### Defined in
 
-[observer/src/media-query.composable.ts:10](https://github.com/bynaryDE/angular-extensions/blob/fe0b7cf/libs/composables/observer/src/media-query.composable.ts#L10)
+[observer/src/media-query.composable.ts:10](https://github.com/bynaryDE/angular-extensions/blob/717fdcd/libs/composables/observer/src/media-query.composable.ts#L10)
 
 ___
 
 ### usePreferredColorScheme
 
-▸ **usePreferredColorScheme**(): `Signal`\<``null`` \| [`ColorScheme`](bynary_composables_observer.md#colorscheme)\>
+▸ **usePreferredColorScheme**(): `Signal`\<``null`` \| [`ColorScheme`](../wiki/@bynary.composables.observer#colorscheme)\>
 
 Returns the preferred color scheme of the user
 
 #### Returns
 
-`Signal`\<``null`` \| [`ColorScheme`](bynary_composables_observer.md#colorscheme)\>
+`Signal`\<``null`` \| [`ColorScheme`](../wiki/@bynary.composables.observer#colorscheme)\>
 
 #### Defined in
 
-[observer/src/color-scheme.composable.ts:20](https://github.com/bynaryDE/angular-extensions/blob/fe0b7cf/libs/composables/observer/src/color-scheme.composable.ts#L20)
+[observer/src/color-scheme.composable.ts:20](https://github.com/bynaryDE/angular-extensions/blob/717fdcd/libs/composables/observer/src/color-scheme.composable.ts#L20)
