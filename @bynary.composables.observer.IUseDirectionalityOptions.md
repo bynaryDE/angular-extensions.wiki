@@ -18,4 +18,4 @@ A set of options for the [useDirectionality](../wiki/@bynary.composables.observe
 
 #### Defined in
 
-[observer/src/directionality.composable.ts:11](https://github.com/bynaryDE/angular-extensions/blob/717fdcd/libs/composables/observer/src/directionality.composable.ts#L11)
+[observer/src/directionality.composable.ts:11](https://github.com/bynaryDE/angular-extensions/blob/9fc5632/libs/composables/observer/src/directionality.composable.ts#L11)
