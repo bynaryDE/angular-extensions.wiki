@@ -12,8 +12,6 @@
 
 ### Functions
 
-- [useActivate](../wiki/@bynary.composables.observer#useactivate)
-- [useActivateSignal](../wiki/@bynary.composables.observer#useactivatesignal)
 - [useBreakpoint](../wiki/@bynary.composables.observer#usebreakpoint)
 - [useColorScheme](../wiki/@bynary.composables.observer#usecolorscheme)
 - [useDirectionality](../wiki/@bynary.composables.observer#usedirectionality)
@@ -29,49 +27,9 @@
 
 #### Defined in
 
-[observer/src/color-scheme.composable.ts:5](https://github.com/bynaryDE/angular-extensions/blob/8dd9cbd/libs/composables/observer/src/color-scheme.composable.ts#L5)
+[observer/src/color-scheme.composable.ts:5](https://github.com/bynaryDE/angular-extensions/blob/b21cb94/libs/composables/observer/src/color-scheme.composable.ts#L5)
 
 ## Functions
-
-### useActivate
-
-▸ **useActivate**(`options`): `Observable`\<[`PointerEvent`]( https://developer.mozilla.org/en-US/docs/Web/API/PointerEvent ) \| [`KeyboardEvent`]( https://developer.mozilla.org/en-US/docs/Web/API/KeyboardEvent )\>
-
-#### Parameters
-
-| Name | Type |
-| :------ | :------ |
-| `options` | `IUseActivateOptions` |
-
-#### Returns
-
-`Observable`\<[`PointerEvent`]( https://developer.mozilla.org/en-US/docs/Web/API/PointerEvent ) \| [`KeyboardEvent`]( https://developer.mozilla.org/en-US/docs/Web/API/KeyboardEvent )\>
-
-#### Defined in
-
-[observer/src/activate.composable.ts:11](https://github.com/bynaryDE/angular-extensions/blob/8dd9cbd/libs/composables/observer/src/activate.composable.ts#L11)
-
-___
-
-### useActivateSignal
-
-▸ **useActivateSignal**(`options`): `Signal`\<`undefined` \| [`Event`]( https://developer.mozilla.org/en-US/docs/Web/API/Event )\>
-
-#### Parameters
-
-| Name | Type |
-| :------ | :------ |
-| `options` | `IUseActivateOptions` |
-
-#### Returns
-
-`Signal`\<`undefined` \| [`Event`]( https://developer.mozilla.org/en-US/docs/Web/API/Event )\>
-
-#### Defined in
-
-[observer/src/activate.composable.ts:22](https://github.com/bynaryDE/angular-extensions/blob/8dd9cbd/libs/composables/observer/src/activate.composable.ts#L22)
-
-___
 
 ### useBreakpoint
 
@@ -89,7 +47,7 @@ ___
 
 #### Defined in
 
-[observer/src/breakpoint.composable.ts:6](https://github.com/bynaryDE/angular-extensions/blob/8dd9cbd/libs/composables/observer/src/breakpoint.composable.ts#L6)
+[observer/src/breakpoint.composable.ts:6](https://github.com/bynaryDE/angular-extensions/blob/b21cb94/libs/composables/observer/src/breakpoint.composable.ts#L6)
 
 ___
 
@@ -122,7 +80,7 @@ A set of signals to handle the color scheme
 
 #### Defined in
 
-[observer/src/color-scheme.composable.ts:44](https://github.com/bynaryDE/angular-extensions/blob/8dd9cbd/libs/composables/observer/src/color-scheme.composable.ts#L44)
+[observer/src/color-scheme.composable.ts:44](https://github.com/bynaryDE/angular-extensions/blob/b21cb94/libs/composables/observer/src/color-scheme.composable.ts#L44)
 
 ___
 
@@ -144,7 +102,7 @@ Creates a signal that emits the current directionality
 
 #### Defined in
 
-[observer/src/directionality.composable.ts:25](https://github.com/bynaryDE/angular-extensions/blob/8dd9cbd/libs/composables/observer/src/directionality.composable.ts#L25)
+[observer/src/directionality.composable.ts:35](https://github.com/bynaryDE/angular-extensions/blob/b21cb94/libs/composables/observer/src/directionality.composable.ts#L35)
 
 ___
 
@@ -152,7 +110,8 @@ ___
 
 ▸ **useEvent**\<`Target`, `Name`\>(`eventName`, `target?`, `options?`): `Signal`\<`undefined` \| `EventType`\<`Target`, `Name`\>\>
 
-Creates a signal that emits events from the given target
+Creates a signal that listens for events on the given target and holds the last corresponding event.
+By default, the target is the ElementRef#nativeElement native element of the current component.
 
 #### Type parameters
 
@@ -173,9 +132,22 @@ Creates a signal that emits events from the given target
 
 `Signal`\<`undefined` \| `EventType`\<`Target`, `Name`\>\>
 
+**`Example`**
+
+```ts
+const mouseMove = useEvent('mousemove');
+```
+
+**`Example`**
+
+You can also pass a custom target to listen on:
+```ts
+const mouseEnter = useEvent('mouseenter', myChildElement);
+```
+
 #### Defined in
 
-[observer/src/event.composable.ts:12](https://github.com/bynaryDE/angular-extensions/blob/8dd9cbd/libs/composables/observer/src/event.composable.ts#L12)
+[observer/src/event.composable.ts:24](https://github.com/bynaryDE/angular-extensions/blob/b21cb94/libs/composables/observer/src/event.composable.ts#L24)
 
 ___
 
@@ -183,7 +155,7 @@ ___
 
 ▸ **useMediaQuery**(`query`): `Signal`\<`boolean`\>
 
-Returns a signal that emits when the given media query matches
+Returns a signal that tracks whether the given media query matches.
 
 #### Parameters
 
@@ -195,9 +167,19 @@ Returns a signal that emits when the given media query matches
 
 `Signal`\<`boolean`\>
 
+**`See`**
+
+https://developer.mozilla.org/en-US/docs/Web/API/Window/matchMedia
+
+**`Example`**
+
+```ts
+const isPortrait = useMediaQuery('(orientation: portrait)');
+```
+
 #### Defined in
 
-[observer/src/media-query.composable.ts:10](https://github.com/bynaryDE/angular-extensions/blob/8dd9cbd/libs/composables/observer/src/media-query.composable.ts#L10)
+[observer/src/media-query.composable.ts:17](https://github.com/bynaryDE/angular-extensions/blob/b21cb94/libs/composables/observer/src/media-query.composable.ts#L17)
 
 ___
 
@@ -213,4 +195,4 @@ Returns the preferred color scheme of the user
 
 #### Defined in
 
-[observer/src/color-scheme.composable.ts:20](https://github.com/bynaryDE/angular-extensions/blob/8dd9cbd/libs/composables/observer/src/color-scheme.composable.ts#L20)
+[observer/src/color-scheme.composable.ts:20](https://github.com/bynaryDE/angular-extensions/blob/b21cb94/libs/composables/observer/src/color-scheme.composable.ts#L20)

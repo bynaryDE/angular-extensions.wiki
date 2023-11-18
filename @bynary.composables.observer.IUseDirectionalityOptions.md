@@ -16,6 +16,8 @@ A set of options for the [useDirectionality](../wiki/@bynary.composables.observe
 
 • `Optional` **target**: [`Element`]( https://developer.mozilla.org/en-US/docs/Web/API/Element )
 
+The target element to bind the directionality to. Defaults to the <html> element.
+
 #### Defined in
 
-[observer/src/directionality.composable.ts:11](https://github.com/bynaryDE/angular-extensions/blob/8dd9cbd/libs/composables/observer/src/directionality.composable.ts#L11)
+[observer/src/directionality.composable.ts:15](https://github.com/bynaryDE/angular-extensions/blob/b21cb94/libs/composables/observer/src/directionality.composable.ts#L15)
