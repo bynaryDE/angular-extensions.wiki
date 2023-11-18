@@ -1,5 +1,7 @@
 # Module: @bynary/composables/class
 
+Composables to bind classes on elements.
+
 ## Table of contents
 
 ### Interfaces
@@ -37,7 +39,7 @@
 
 #### Defined in
 
-[class/src/classes.composable.ts:4](https://github.com/bynaryDE/angular-extensions/blob/0d598fb/libs/composables/class/src/classes.composable.ts#L4)
+[class/src/classes.composable.ts:4](https://github.com/bynaryDE/angular-extensions/blob/f9df0ed/libs/composables/class/src/classes.composable.ts#L4)
 
 ## Variables
 
@@ -49,7 +51,7 @@ Injection token for providing a base CSS class.
 
 #### Defined in
 
-[class/src/provide-base-class.ts:6](https://github.com/bynaryDE/angular-extensions/blob/0d598fb/libs/composables/class/src/provide-base-class.ts#L6)
+[class/src/provide-base-class.ts:6](https://github.com/bynaryDE/angular-extensions/blob/f9df0ed/libs/composables/class/src/provide-base-class.ts#L6)
 
 ## Functions
 
@@ -106,7 +108,7 @@ will result in
 
 #### Defined in
 
-[class/src/class.composable.ts:109](https://github.com/bynaryDE/angular-extensions/blob/0d598fb/libs/composables/class/src/class.composable.ts#L109)
+[class/src/class.composable.ts:109](https://github.com/bynaryDE/angular-extensions/blob/f9df0ed/libs/composables/class/src/class.composable.ts#L109)
 
 ___
 
@@ -188,7 +190,7 @@ classesB.set([ 'a', 'b' ]); // <my-component class="baz a b"></my-component>
 
 #### Defined in
 
-[class/src/classes.composable.ts:128](https://github.com/bynaryDE/angular-extensions/blob/0d598fb/libs/composables/class/src/classes.composable.ts#L128)
+[class/src/classes.composable.ts:128](https://github.com/bynaryDE/angular-extensions/blob/f9df0ed/libs/composables/class/src/classes.composable.ts#L128)
 
 ___
 
@@ -280,7 +282,7 @@ will result in
 
 #### Defined in
 
-[class/src/modifier.composable.ts:132](https://github.com/bynaryDE/angular-extensions/blob/0d598fb/libs/composables/class/src/modifier.composable.ts#L132)
+[class/src/modifier.composable.ts:132](https://github.com/bynaryDE/angular-extensions/blob/f9df0ed/libs/composables/class/src/modifier.composable.ts#L132)
 
 ___
 
@@ -342,7 +344,7 @@ color.set('blue'); // <my-component class="my-component my-component--blue"></my
 
 #### Defined in
 
-[class/src/modifier-group.composable.ts:124](https://github.com/bynaryDE/angular-extensions/blob/0d598fb/libs/composables/class/src/modifier-group.composable.ts#L124)
+[class/src/modifier-group.composable.ts:124](https://github.com/bynaryDE/angular-extensions/blob/f9df0ed/libs/composables/class/src/modifier-group.composable.ts#L124)
 
 ___
 
@@ -391,7 +393,7 @@ class MyComponent {
 
 #### Defined in
 
-[class/src/provide-base-class.ts:30](https://github.com/bynaryDE/angular-extensions/blob/0d598fb/libs/composables/class/src/provide-base-class.ts#L30)
+[class/src/provide-base-class.ts:30](https://github.com/bynaryDE/angular-extensions/blob/f9df0ed/libs/composables/class/src/provide-base-class.ts#L30)
 
 ___
 
@@ -437,7 +439,7 @@ will result in
 
 #### Defined in
 
-[class/src/class.composable.ts:66](https://github.com/bynaryDE/angular-extensions/blob/0d598fb/libs/composables/class/src/class.composable.ts#L66)
+[class/src/class.composable.ts:66](https://github.com/bynaryDE/angular-extensions/blob/f9df0ed/libs/composables/class/src/class.composable.ts#L66)
 
 ___
 
@@ -520,7 +522,7 @@ class MyComponent {
 
 #### Defined in
 
-[class/src/classes.composable.ts:66](https://github.com/bynaryDE/angular-extensions/blob/0d598fb/libs/composables/class/src/classes.composable.ts#L66)
+[class/src/classes.composable.ts:66](https://github.com/bynaryDE/angular-extensions/blob/f9df0ed/libs/composables/class/src/classes.composable.ts#L66)
 
 ___
 
@@ -543,7 +545,7 @@ Creates a signal that allows to toggle the given modifier class on the host elem
 
 #### Defined in
 
-[class/src/modifier.composable.ts:195](https://github.com/bynaryDE/angular-extensions/blob/0d598fb/libs/composables/class/src/modifier.composable.ts#L195)
+[class/src/modifier.composable.ts:195](https://github.com/bynaryDE/angular-extensions/blob/f9df0ed/libs/composables/class/src/modifier.composable.ts#L195)
 
 ___
 
@@ -595,4 +597,4 @@ color.set('blue'); // <my-component class="my-component my-component--blue"></my
 
 #### Defined in
 
-[class/src/modifier-group.composable.ts:186](https://github.com/bynaryDE/angular-extensions/blob/0d598fb/libs/composables/class/src/modifier-group.composable.ts#L186)
+[class/src/modifier-group.composable.ts:186](https://github.com/bynaryDE/angular-extensions/blob/f9df0ed/libs/composables/class/src/modifier-group.composable.ts#L186)

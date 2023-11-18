@@ -1,16 +1,18 @@
-# Module: storage/src/public-api
+# Module: @bynary/composables/storage
+
+Composables for reading and writing data to the storage of the browser.
 
 ## Table of contents
 
 ### Interfaces
 
-- [IBindStorageOptions](../wiki/storage.src.public-api.IBindStorageOptions)
-- [IUseStorageOptions](../wiki/storage.src.public-api.IUseStorageOptions)
+- [IBindStorageOptions](../wiki/@bynary.composables.storage.IBindStorageOptions)
+- [IUseStorageOptions](../wiki/@bynary.composables.storage.IUseStorageOptions)
 
 ### Functions
 
-- [bindStorage](../wiki/storage.src.public-api#bindstorage)
-- [useStorage](../wiki/storage.src.public-api#usestorage)
+- [bindStorage](../wiki/@bynary.composables.storage#bindstorage)
+- [useStorage](../wiki/@bynary.composables.storage#usestorage)
 
 ## Functions
 
@@ -34,7 +36,7 @@ When the value in the storage changes, the signal will be updated.
 | :------ | :------ | :------ |
 | `key` | `string` | The key to use for the storage |
 | `value` | `T` | The signal to bind to the storage |
-| `options?` | [`IBindStorageOptions`](../wiki/storage.src.public-api.IBindStorageOptions) | A set of options for the storage |
+| `options?` | [`IBindStorageOptions`](../wiki/@bynary.composables.storage.IBindStorageOptions) | A set of options for the storage |
 
 #### Returns
 
@@ -57,7 +59,7 @@ localStorage.setItem('name', 'Mary'); // name() === 'Mary';
 
 #### Defined in
 
-[storage/src/bind-storage.composable.ts:44](https://github.com/bynaryDE/angular-extensions/blob/0d598fb/libs/composables/storage/src/bind-storage.composable.ts#L44)
+[storage/src/bind-storage.composable.ts:44](https://github.com/bynaryDE/angular-extensions/blob/f9df0ed/libs/composables/storage/src/bind-storage.composable.ts#L44)
 
 ___
 
@@ -80,7 +82,7 @@ When the value in the storage changes, the signal will be updated.
 | Name | Type | Description |
 | :------ | :------ | :------ |
 | `key` | `string` | The key to use for the storage |
-| `options?` | [`IUseStorageOptions`](../wiki/storage.src.public-api.IUseStorageOptions)\<`T`\> | A set of options for the storage |
+| `options?` | [`IUseStorageOptions`](../wiki/@bynary.composables.storage.IUseStorageOptions)\<`T`\> | A set of options for the storage |
 
 #### Returns
 
@@ -101,4 +103,4 @@ localStorage.setItem('name', 'Mary'); // name() === 'Mary';
 
 #### Defined in
 
-[storage/src/use-storage.composable.ts:52](https://github.com/bynaryDE/angular-extensions/blob/0d598fb/libs/composables/storage/src/use-storage.composable.ts#L52)
+[storage/src/use-storage.composable.ts:52](https://github.com/bynaryDE/angular-extensions/blob/f9df0ed/libs/composables/storage/src/use-storage.composable.ts#L52)

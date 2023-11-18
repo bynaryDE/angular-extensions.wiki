@@ -1,11 +1,13 @@
-# Module: title/src/public-api
+# Module: @bynary/composables/title
+
+Composables for managing the title of the page.
 
 ## Table of contents
 
 ### Functions
 
-- [bindTitle](../wiki/title.src.public-api#bindtitle)
-- [useTitle](../wiki/title.src.public-api#usetitle)
+- [bindTitle](../wiki/@bynary.composables.title#bindtitle)
+- [useTitle](../wiki/@bynary.composables.title#usetitle)
 
 ## Functions
 
@@ -49,7 +51,7 @@ class MyComponent {
 
 #### Defined in
 
-[title/src/title.composable.ts:24](https://github.com/bynaryDE/angular-extensions/blob/0d598fb/libs/composables/title/src/title.composable.ts#L24)
+[title/src/title.composable.ts:24](https://github.com/bynaryDE/angular-extensions/blob/f9df0ed/libs/composables/title/src/title.composable.ts#L24)
 
 ___
 
@@ -101,4 +103,4 @@ class MyComponent {
 
 #### Defined in
 
-[title/src/title.composable.ts:67](https://github.com/bynaryDE/angular-extensions/blob/0d598fb/libs/composables/title/src/title.composable.ts#L67)
+[title/src/title.composable.ts:67](https://github.com/bynaryDE/angular-extensions/blob/f9df0ed/libs/composables/title/src/title.composable.ts#L67)
