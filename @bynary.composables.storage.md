@@ -43,7 +43,7 @@
 
 #### Defined in
 
-[storage/src/bind-storage.composable.ts:15](https://github.com/bynaryDE/angular-extensions/blob/b21cb94/libs/composables/storage/src/bind-storage.composable.ts#L15)
+[storage/src/bind-storage.composable.ts:15](https://github.com/bynaryDE/angular-extensions/blob/d6744b8/libs/composables/storage/src/bind-storage.composable.ts#L15)
 
 ___
 
@@ -68,7 +68,7 @@ ___
 
 #### Defined in
 
-[storage/src/bind-storage.composable.ts:9](https://github.com/bynaryDE/angular-extensions/blob/b21cb94/libs/composables/storage/src/bind-storage.composable.ts#L9)
+[storage/src/bind-storage.composable.ts:9](https://github.com/bynaryDE/angular-extensions/blob/d6744b8/libs/composables/storage/src/bind-storage.composable.ts#L9)
 
 ___
 
@@ -96,7 +96,7 @@ ___
 
 #### Defined in
 
-[storage/src/read-from-storage.composable.ts:10](https://github.com/bynaryDE/angular-extensions/blob/b21cb94/libs/composables/storage/src/read-from-storage.composable.ts#L10)
+[storage/src/read-from-storage.composable.ts:10](https://github.com/bynaryDE/angular-extensions/blob/d6744b8/libs/composables/storage/src/read-from-storage.composable.ts#L10)
 
 ___
 
@@ -125,7 +125,7 @@ Creates a signal that is synced with the given storage
 
 #### Defined in
 
-[storage/src/use-storage.composable.ts:24](https://github.com/bynaryDE/angular-extensions/blob/b21cb94/libs/composables/storage/src/use-storage.composable.ts#L24)
+[storage/src/use-storage.composable.ts:24](https://github.com/bynaryDE/angular-extensions/blob/d6744b8/libs/composables/storage/src/use-storage.composable.ts#L24)
 
 ___
 
@@ -153,4 +153,4 @@ ___
 
 #### Defined in
 
-[storage/src/write-to-storage.composable.ts:10](https://github.com/bynaryDE/angular-extensions/blob/b21cb94/libs/composables/storage/src/write-to-storage.composable.ts#L10)
+[storage/src/write-to-storage.composable.ts:10](https://github.com/bynaryDE/angular-extensions/blob/d6744b8/libs/composables/storage/src/write-to-storage.composable.ts#L10)

@@ -20,4 +20,4 @@ The target element to bind the directionality to. Defaults to the <html> element
 
 #### Defined in
 
-[observer/src/directionality.composable.ts:15](https://github.com/bynaryDE/angular-extensions/blob/b21cb94/libs/composables/observer/src/directionality.composable.ts#L15)
+[observer/src/directionality.composable.ts:15](https://github.com/bynaryDE/angular-extensions/blob/d6744b8/libs/composables/observer/src/directionality.composable.ts#L15)

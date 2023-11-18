@@ -27,7 +27,7 @@
 
 #### Defined in
 
-[observer/src/color-scheme.composable.ts:5](https://github.com/bynaryDE/angular-extensions/blob/b21cb94/libs/composables/observer/src/color-scheme.composable.ts#L5)
+[observer/src/color-scheme.composable.ts:5](https://github.com/bynaryDE/angular-extensions/blob/d6744b8/libs/composables/observer/src/color-scheme.composable.ts#L5)
 
 ## Functions
 
@@ -47,7 +47,7 @@
 
 #### Defined in
 
-[observer/src/breakpoint.composable.ts:6](https://github.com/bynaryDE/angular-extensions/blob/b21cb94/libs/composables/observer/src/breakpoint.composable.ts#L6)
+[observer/src/breakpoint.composable.ts:6](https://github.com/bynaryDE/angular-extensions/blob/d6744b8/libs/composables/observer/src/breakpoint.composable.ts#L6)
 
 ___
 
@@ -80,7 +80,7 @@ A set of signals to handle the color scheme
 
 #### Defined in
 
-[observer/src/color-scheme.composable.ts:44](https://github.com/bynaryDE/angular-extensions/blob/b21cb94/libs/composables/observer/src/color-scheme.composable.ts#L44)
+[observer/src/color-scheme.composable.ts:44](https://github.com/bynaryDE/angular-extensions/blob/d6744b8/libs/composables/observer/src/color-scheme.composable.ts#L44)
 
 ___
 
@@ -102,7 +102,7 @@ Creates a signal that emits the current directionality
 
 #### Defined in
 
-[observer/src/directionality.composable.ts:35](https://github.com/bynaryDE/angular-extensions/blob/b21cb94/libs/composables/observer/src/directionality.composable.ts#L35)
+[observer/src/directionality.composable.ts:35](https://github.com/bynaryDE/angular-extensions/blob/d6744b8/libs/composables/observer/src/directionality.composable.ts#L35)
 
 ___
 
@@ -147,7 +147,7 @@ const mouseEnter = useEvent('mouseenter', myChildElement);
 
 #### Defined in
 
-[observer/src/event.composable.ts:24](https://github.com/bynaryDE/angular-extensions/blob/b21cb94/libs/composables/observer/src/event.composable.ts#L24)
+[observer/src/event.composable.ts:24](https://github.com/bynaryDE/angular-extensions/blob/d6744b8/libs/composables/observer/src/event.composable.ts#L24)
 
 ___
 
@@ -179,7 +179,7 @@ const isPortrait = useMediaQuery('(orientation: portrait)');
 
 #### Defined in
 
-[observer/src/media-query.composable.ts:17](https://github.com/bynaryDE/angular-extensions/blob/b21cb94/libs/composables/observer/src/media-query.composable.ts#L17)
+[observer/src/media-query.composable.ts:17](https://github.com/bynaryDE/angular-extensions/blob/d6744b8/libs/composables/observer/src/media-query.composable.ts#L17)
 
 ___
 
@@ -195,4 +195,4 @@ Returns the preferred color scheme of the user
 
 #### Defined in
 
-[observer/src/color-scheme.composable.ts:20](https://github.com/bynaryDE/angular-extensions/blob/b21cb94/libs/composables/observer/src/color-scheme.composable.ts#L20)
+[observer/src/color-scheme.composable.ts:20](https://github.com/bynaryDE/angular-extensions/blob/d6744b8/libs/composables/observer/src/color-scheme.composable.ts#L20)
