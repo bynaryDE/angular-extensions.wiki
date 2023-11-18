@@ -1,0 +1,104 @@
+# Module: storage/src/public-api
+
+## Table of contents
+
+### Interfaces
+
+- [IBindStorageOptions](../wiki/storage.src.public-api.IBindStorageOptions)
+- [IUseStorageOptions](../wiki/storage.src.public-api.IUseStorageOptions)
+
+### Functions
+
+- [bindStorage](../wiki/storage.src.public-api#bindstorage)
+- [useStorage](../wiki/storage.src.public-api#usestorage)
+
+## Functions
+
+### bindStorage
+
+▸ **bindStorage**\<`T`\>(`key`, `value`, `options?`): `T`
+
+Binds the given signal to the storage.
+When the value of the signal changes, it will be written to the storage.
+When the value in the storage changes, the signal will be updated.
+
+#### Type parameters
+
+| Name | Type |
+| :------ | :------ |
+| `T` | extends `WritableSignal`\<`undefined` \| ``null`` \| `string`\> |
+
+#### Parameters
+
+| Name | Type | Description |
+| :------ | :------ | :------ |
+| `key` | `string` | The key to use for the storage |
+| `value` | `T` | The signal to bind to the storage |
+| `options?` | [`IBindStorageOptions`](../wiki/storage.src.public-api.IBindStorageOptions) | A set of options for the storage |
+
+#### Returns
+
+`T`
+
+**`Example`**
+
+```ts
+const name = signal('Jane');
+
+// will set the value in the storage to 'Jane', even if it was previously set to something else
+bindStorage('name', name); // localStorage.getItem('name') === 'Jane';
+
+// changing the signal directly will update the storage
+name.set('Alice'); // localStorage.getItem('name') === 'Alice';
+
+// changing the value in the storage will update the signal
+localStorage.setItem('name', 'Mary'); // name() === 'Mary';
+```
+
+#### Defined in
+
+[storage/src/bind-storage.composable.ts:44](https://github.com/bynaryDE/angular-extensions/blob/cb37eb3/libs/composables/storage/src/bind-storage.composable.ts#L44)
+
+___
+
+### useStorage
+
+▸ **useStorage**\<`T`\>(`key`, `options?`): `WritableSignal`\<``null`` \| `T`\>
+
+Creates a signal that is synced with the given storage.
+When the value of the signal changes, it will be written to the storage.
+When the value in the storage changes, the signal will be updated.
+
+#### Type parameters
+
+| Name | Type |
+| :------ | :------ |
+| `T` | extends `string` |
+
+#### Parameters
+
+| Name | Type | Description |
+| :------ | :------ | :------ |
+| `key` | `string` | The key to use for the storage |
+| `options?` | [`IUseStorageOptions`](../wiki/storage.src.public-api.IUseStorageOptions)\<`T`\> | A set of options for the storage |
+
+#### Returns
+
+`WritableSignal`\<``null`` \| `T`\>
+
+**`Example`**
+
+```ts
+// will set the value in the storage to 'Jane', even if it was previously set to something else
+const name = useStorage('name', { initialValue: 'Jane' }); // localStorage.getItem('name') === 'Jane';
+
+// changing the signal directly will update the storage
+name.set('Alice'); // localStorage.getItem('name') === 'Alice';
+
+// changing the value in the storage will update the signal
+localStorage.setItem('name', 'Mary'); // name() === 'Mary';
+```
+
+#### Defined in
+
+[storage/src/use-storage.composable.ts:52](https://github.com/bynaryDE/angular-extensions/blob/cb37eb3/libs/composables/storage/src/use-storage.composable.ts#L52)

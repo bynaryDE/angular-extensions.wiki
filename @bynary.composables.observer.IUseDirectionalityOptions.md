@@ -18,6 +18,12 @@ A set of options for the [useDirectionality](../wiki/@bynary.composables.observe
 
 The target element to bind the directionality to. Defaults to the <html> element.
 
+**`Default Value`**
+
+```ts
+document.firstElementChild
+```
+
 #### Defined in
 
-[observer/src/directionality.composable.ts:15](https://github.com/bynaryDE/angular-extensions/blob/4820f96/libs/composables/observer/src/directionality.composable.ts#L15)
+[observer/src/directionality.composable.ts:17](https://github.com/bynaryDE/angular-extensions/blob/cb37eb3/libs/composables/observer/src/directionality.composable.ts#L17)

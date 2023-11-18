@@ -27,13 +27,16 @@
 
 #### Defined in
 
-[observer/src/color-scheme.composable.ts:5](https://github.com/bynaryDE/angular-extensions/blob/4820f96/libs/composables/observer/src/color-scheme.composable.ts#L5)
+[observer/src/color-scheme.composable.ts:5](https://github.com/bynaryDE/angular-extensions/blob/cb37eb3/libs/composables/observer/src/color-scheme.composable.ts#L5)
 
 ## Functions
 
 ### useBreakpoint
 
 ▸ **useBreakpoint**(`breakpoint`): `Signal`\<`boolean`\>
+
+Creates a signal that tracks whether the given breakpoint matches.
+Uses the BreakpointObserver under the hood.
 
 #### Parameters
 
@@ -45,23 +48,48 @@
 
 `Signal`\<`boolean`\>
 
+**`See`**
+
+https://material.angular.io/cdk/layout/overview#breakpoint-observer
+
+**`Example`**
+
+```ts
+const isSmallScreen = useBreakpoint('(max-width: 599px)');
+```
+
+**`Example`**
+
+You can also use the predefined breakpoints from Breakpoints:
+```ts
+const isHandset = useBreakpoint(Breakpoints.Handset);
+``
+
+@param breakpoint - The breakpoint to match
+
 #### Defined in
 
-[observer/src/breakpoint.composable.ts:6](https://github.com/bynaryDE/angular-extensions/blob/4820f96/libs/composables/observer/src/breakpoint.composable.ts#L6)
+[observer/src/breakpoint.composable.ts:25](https://github.com/bynaryDE/angular-extensions/blob/cb37eb3/libs/composables/observer/src/breakpoint.composable.ts#L25)
 
 ___
 
 ### useColorScheme
 
-▸ **useColorScheme**(`options?`): `Object`
+▸ **useColorScheme**\<`CustomColorScheme`\>(`options?`): `Object`
 
 A composable to handle the used color scheme of the app
+
+#### Type parameters
+
+| Name | Type |
+| :------ | :------ |
+| `CustomColorScheme` | extends [`ColorScheme`](../wiki/@bynary.composables.observer#colorscheme) = [`ColorScheme`](../wiki/@bynary.composables.observer#colorscheme) |
 
 #### Parameters
 
 | Name | Type | Description |
 | :------ | :------ | :------ |
-| `options?` | `IUsePreferredColorSchemeOptions` | Options for the composable |
+| `options?` | `IUseColorSchemeOptions`\<`CustomColorScheme`\> | Options for the composable |
 
 #### Returns
 
@@ -70,17 +98,44 @@ A composable to handle the used color scheme of the app
 A set of signals to handle the color scheme
 - preferred: The preferred color scheme of the user based on the browser settings
 - store: A signal to override the preferred color scheme
-- resolved: The resolved color scheme, based on the preferred color scheme and the override
+- resolved: The resolved color scheme, based on the preferred color scheme and the override. The override will be used if defined, otherwise the preferred color scheme.
 
 | Name | Type |
 | :------ | :------ |
 | `preferred` | `Signal`\<``null`` \| [`ColorScheme`](../wiki/@bynary.composables.observer#colorscheme)\> |
 | `resolved` | `Signal`\<``null`` \| [`ColorScheme`](../wiki/@bynary.composables.observer#colorscheme)\> |
-| `store` | `WritableSignal`\<``null`` \| [`ColorScheme`](../wiki/@bynary.composables.observer#colorscheme)\> |
+| `store` | `WritableSignal`\<``null`` \| `CustomColorScheme`\> |
+
+**`Example`**
+
+```ts
+// Assuming the user has set the preferred color scheme to 'dark' in the browser settings
+const { preferred, store, resolved } = useColorScheme();
+preferred(); // 'dark'
+store(); // 'dark'
+resolved(); // 'dark'
+
+// If the user changes the preferred color scheme to 'light' in the browser settings
+preferred(); // 'light'
+store(); // 'dark'
+resolved(); // 'dark'
+
+// If the user changes the color scheme to 'light' in the app
+store('light');
+preferred(); // 'light'
+store(); // 'light'
+resolved(); // 'light' <- will default to preferred
+
+// If the user changes the color scheme to `null` in the app
+store(null);
+preferred(); // 'light'
+store(); // null
+resolved(); // 'light' <- will default to preferred
+```
 
 #### Defined in
 
-[observer/src/color-scheme.composable.ts:44](https://github.com/bynaryDE/angular-extensions/blob/4820f96/libs/composables/observer/src/color-scheme.composable.ts#L44)
+[observer/src/color-scheme.composable.ts:97](https://github.com/bynaryDE/angular-extensions/blob/cb37eb3/libs/composables/observer/src/color-scheme.composable.ts#L97)
 
 ___
 
@@ -100,9 +155,22 @@ Creates a signal that emits the current directionality
 
 `WritableSignal`\<`Direction`\>
 
+**`Example`**
+
+```ts
+const target = document.firstElementChild; // this is the default target and does not need to be specified in the options
+const direction = useDirectionality(); // direction() === 'ltr' | 'rtl'
+
+// If a target is specified, the 'dir' attribute of the target will be updated
+direction.set('ltr'); // target.getAttribute('dir') === 'ltr'
+
+// When the directionality changes, the signal will be updated
+target.setAttribute('dir', 'rtl'); // direction() === 'rtl'
+```
+
 #### Defined in
 
-[observer/src/directionality.composable.ts:35](https://github.com/bynaryDE/angular-extensions/blob/4820f96/libs/composables/observer/src/directionality.composable.ts#L35)
+[observer/src/directionality.composable.ts:49](https://github.com/bynaryDE/angular-extensions/blob/cb37eb3/libs/composables/observer/src/directionality.composable.ts#L49)
 
 ___
 
@@ -147,7 +215,7 @@ const mouseEnter = useEvent('mouseenter', myChildElement);
 
 #### Defined in
 
-[observer/src/event.composable.ts:24](https://github.com/bynaryDE/angular-extensions/blob/4820f96/libs/composables/observer/src/event.composable.ts#L24)
+[observer/src/event.composable.ts:24](https://github.com/bynaryDE/angular-extensions/blob/cb37eb3/libs/composables/observer/src/event.composable.ts#L24)
 
 ___
 
@@ -179,7 +247,7 @@ const isPortrait = useMediaQuery('(orientation: portrait)');
 
 #### Defined in
 
-[observer/src/media-query.composable.ts:17](https://github.com/bynaryDE/angular-extensions/blob/4820f96/libs/composables/observer/src/media-query.composable.ts#L17)
+[observer/src/media-query.composable.ts:17](https://github.com/bynaryDE/angular-extensions/blob/cb37eb3/libs/composables/observer/src/media-query.composable.ts#L17)
 
 ___
 
@@ -187,12 +255,26 @@ ___
 
 ▸ **usePreferredColorScheme**(): `Signal`\<``null`` \| [`ColorScheme`](../wiki/@bynary.composables.observer#colorscheme)\>
 
-Returns the preferred color scheme of the user
+Returns the preferred color scheme of the browser.
+The possible values are
+- 'light', if the user has set the preferred color scheme to 'light' in the browser settings
+- 'dark', if the user has set the preferred color scheme to 'dark' in the browser settings
+- null, if the user has not set a preferred color scheme in the browser settings
 
 #### Returns
 
 `Signal`\<``null`` \| [`ColorScheme`](../wiki/@bynary.composables.observer#colorscheme)\>
 
+**`Example`**
+
+```ts
+// e.g. if the user has set the preferred color scheme to 'dark' in the browser settings
+const preferred = usePreferredColorScheme(); // preferred() === 'dark';
+
+// If the preferred color scheme changes, the signal will be updated. E.g. if the user changes the preferred color scheme to 'light'
+preferred(); // 'light'
+```
+
 #### Defined in
 
-[observer/src/color-scheme.composable.ts:20](https://github.com/bynaryDE/angular-extensions/blob/4820f96/libs/composables/observer/src/color-scheme.composable.ts#L20)
+[observer/src/color-scheme.composable.ts:47](https://github.com/bynaryDE/angular-extensions/blob/cb37eb3/libs/composables/observer/src/color-scheme.composable.ts#L47)

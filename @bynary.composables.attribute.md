@@ -87,7 +87,7 @@ will result in
 
 #### Defined in
 
-[attribute/src/attribute.composable.ts:253](https://github.com/bynaryDE/angular-extensions/blob/4820f96/libs/composables/attribute/src/attribute.composable.ts#L253)
+[attribute/src/attribute.composable.ts:253](https://github.com/bynaryDE/angular-extensions/blob/cb37eb3/libs/composables/attribute/src/attribute.composable.ts#L253)
 
 ___
 
@@ -135,7 +135,7 @@ class MyComponent {
 
 #### Defined in
 
-[attribute/src/boolean-attribute.composable.ts:198](https://github.com/bynaryDE/angular-extensions/blob/4820f96/libs/composables/attribute/src/boolean-attribute.composable.ts#L198)
+[attribute/src/boolean-attribute.composable.ts:198](https://github.com/bynaryDE/angular-extensions/blob/cb37eb3/libs/composables/attribute/src/boolean-attribute.composable.ts#L198)
 
 ___
 
@@ -222,7 +222,7 @@ programmatically set value
 
 #### Defined in
 
-[attribute/src/attribute.composable.ts:203](https://github.com/bynaryDE/angular-extensions/blob/4820f96/libs/composables/attribute/src/attribute.composable.ts#L203)
+[attribute/src/attribute.composable.ts:203](https://github.com/bynaryDE/angular-extensions/blob/cb37eb3/libs/composables/attribute/src/attribute.composable.ts#L203)
 
 ___
 
@@ -259,4 +259,4 @@ class MyComponent {
 
 #### Defined in
 
-[attribute/src/boolean-attribute.composable.ts:159](https://github.com/bynaryDE/angular-extensions/blob/4820f96/libs/composables/attribute/src/boolean-attribute.composable.ts#L159)
+[attribute/src/boolean-attribute.composable.ts:159](https://github.com/bynaryDE/angular-extensions/blob/cb37eb3/libs/composables/attribute/src/boolean-attribute.composable.ts#L159)
