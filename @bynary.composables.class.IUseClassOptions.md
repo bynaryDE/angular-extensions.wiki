@@ -32,4 +32,4 @@ Will not set the class initially
 
 #### Defined in
 
-[class/src/class.composable.ts:22](https://github.com/bynaryDE/angular-extensions/blob/899de30/libs/composables/class/src/class.composable.ts#L22)
+[class/src/class.composable.ts:22](https://github.com/bynaryDE/angular-extensions/blob/34bcf4f/libs/composables/class/src/class.composable.ts#L22)
