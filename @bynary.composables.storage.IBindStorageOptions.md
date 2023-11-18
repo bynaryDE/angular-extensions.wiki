@@ -40,7 +40,7 @@ IReadFromStorageOptions.skipInitialRead
 
 #### Defined in
 
-[storage/src/read-from-storage.composable.ts:16](https://github.com/bynaryDE/angular-extensions/blob/f9df0ed/libs/composables/storage/src/read-from-storage.composable.ts#L16)
+[storage/src/read-from-storage.composable.ts:16](https://github.com/bynaryDE/angular-extensions/blob/7e682ea/libs/composables/storage/src/read-from-storage.composable.ts#L16)
 
 ___
 
@@ -62,4 +62,4 @@ IReadFromStorageOptions.storage
 
 #### Defined in
 
-[storage/src/base-storage.ts:12](https://github.com/bynaryDE/angular-extensions/blob/f9df0ed/libs/composables/storage/src/base-storage.ts#L12)
+[storage/src/base-storage.ts:12](https://github.com/bynaryDE/angular-extensions/blob/7e682ea/libs/composables/storage/src/base-storage.ts#L12)
