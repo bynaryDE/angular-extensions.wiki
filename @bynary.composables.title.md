@@ -24,4 +24,4 @@
 
 #### Defined in
 
-[title/src/title.composable.ts:4](https://github.com/bynaryDE/angular-extensions/blob/d6744b8/libs/composables/title/src/title.composable.ts#L4)
+[title/src/title.composable.ts:4](https://github.com/bynaryDE/angular-extensions/blob/59a6400/libs/composables/title/src/title.composable.ts#L4)
