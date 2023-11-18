@@ -26,4 +26,4 @@ document.firstElementChild
 
 #### Defined in
 
-[observer/src/directionality.composable.ts:17](https://github.com/bynaryDE/angular-extensions/blob/bb91a74/libs/composables/observer/src/directionality.composable.ts#L17)
+[observer/src/directionality.composable.ts:17](https://github.com/bynaryDE/angular-extensions/blob/862b67d/libs/composables/observer/src/directionality.composable.ts#L17)
