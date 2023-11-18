@@ -69,7 +69,7 @@ will result in
 
 #### Defined in
 
-[attribute/src/attribute.composable.ts:65](https://github.com/bynaryDE/angular-extensions/blob/637c599/libs/composables/attribute/src/attribute.composable.ts#L65)
+[attribute/src/attribute.composable.ts:65](https://github.com/bynaryDE/angular-extensions/blob/899de30/libs/composables/attribute/src/attribute.composable.ts#L65)
 
 ___
 
@@ -97,7 +97,7 @@ will result in
 
 #### Defined in
 
-[attribute/src/attribute.composable.ts:109](https://github.com/bynaryDE/angular-extensions/blob/637c599/libs/composables/attribute/src/attribute.composable.ts#L109)
+[attribute/src/attribute.composable.ts:109](https://github.com/bynaryDE/angular-extensions/blob/899de30/libs/composables/attribute/src/attribute.composable.ts#L109)
 
 ___
 
@@ -132,7 +132,7 @@ will result in
 
 #### Defined in
 
-[attribute/src/attribute.composable.ts:28](https://github.com/bynaryDE/angular-extensions/blob/637c599/libs/composables/attribute/src/attribute.composable.ts#L28)
+[attribute/src/attribute.composable.ts:28](https://github.com/bynaryDE/angular-extensions/blob/899de30/libs/composables/attribute/src/attribute.composable.ts#L28)
 
 ___
 
@@ -162,4 +162,4 @@ class MyComponent {
 
 #### Defined in
 
-[attribute/src/attribute.composable.ts:83](https://github.com/bynaryDE/angular-extensions/blob/637c599/libs/composables/attribute/src/attribute.composable.ts#L83)
+[attribute/src/attribute.composable.ts:83](https://github.com/bynaryDE/angular-extensions/blob/899de30/libs/composables/attribute/src/attribute.composable.ts#L83)
