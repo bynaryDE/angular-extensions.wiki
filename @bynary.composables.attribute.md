@@ -79,7 +79,7 @@ class BooksComponent {
 
 #### Defined in
 
-[ngxs/src/select.composable.ts:7](https://github.com/bynaryDE/angular-extensions/blob/2c42140/libs/composables/ngxs/src/select.composable.ts#L7)
+[ngxs/src/select.composable.ts:7](https://github.com/bynaryDE/angular-extensions/blob/ea16e49/libs/composables/ngxs/src/select.composable.ts#L7)
 
 ▸ **useSelect**\<`T`\>(`selector`): `Signal`\<`T`\>
 
@@ -126,7 +126,7 @@ class BooksComponent {
 
 #### Defined in
 
-[ngxs/src/select.composable.ts:8](https://github.com/bynaryDE/angular-extensions/blob/2c42140/libs/composables/ngxs/src/select.composable.ts#L8)
+[ngxs/src/select.composable.ts:8](https://github.com/bynaryDE/angular-extensions/blob/ea16e49/libs/composables/ngxs/src/select.composable.ts#L8)
 
 ▸ **useSelect**\<`T`\>(`selector`): `Signal`\<`T`\>
 
@@ -173,4 +173,4 @@ class BooksComponent {
 
 #### Defined in
 
-[ngxs/src/select.composable.ts:9](https://github.com/bynaryDE/angular-extensions/blob/2c42140/libs/composables/ngxs/src/select.composable.ts#L9)
+[ngxs/src/select.composable.ts:9](https://github.com/bynaryDE/angular-extensions/blob/ea16e49/libs/composables/ngxs/src/select.composable.ts#L9)
