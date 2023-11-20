@@ -59,7 +59,7 @@ localStorage.setItem('name', 'Mary'); // name() === 'Mary';
 
 #### Defined in
 
-[storage/src/bind-storage.composable.ts:44](https://github.com/bynaryDE/angular-extensions/blob/34fb7e8/libs/composables/storage/src/bind-storage.composable.ts#L44)
+[storage/src/bind-storage.composable.ts:44](https://github.com/bynaryDE/angular-extensions/blob/ec4b62a/libs/composables/storage/src/bind-storage.composable.ts#L44)
 
 ___
 
@@ -103,4 +103,4 @@ localStorage.setItem('name', 'Mary'); // name() === 'Mary';
 
 #### Defined in
 
-[storage/src/use-storage.composable.ts:52](https://github.com/bynaryDE/angular-extensions/blob/34fb7e8/libs/composables/storage/src/use-storage.composable.ts#L52)
+[storage/src/use-storage.composable.ts:52](https://github.com/bynaryDE/angular-extensions/blob/ec4b62a/libs/composables/storage/src/use-storage.composable.ts#L52)
