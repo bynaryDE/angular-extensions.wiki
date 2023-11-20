@@ -1,262 +1,176 @@
 # Module: @bynary/composables/attribute
 
-Composables to bind attributes on elements.
+Composables for [NGXS](https://www.ngxs.io/).
 
 **`Example`**
 
 ```ts
 @Component({
-   selector: 'my-component',
-   template: '<ng-content></ng-content>'
+   template: `
+     My books:
+     <ul>
+       <li *ngFor="let book of books()>{{ book }}</li>
+     </ul>
+    `
 })
-class MyButton {
-    isDisabled = useBooleanAttribute('disabled');
+class BooksComponent {
 
-    constructor() {
-        bindAttribute('tab-index', computed(() => this.isDisabled() ? '-1' : '0'));
-    }
+   // legacy way using an Observable
+   @Select(BooksState.books)
+   books$: Observable<string[]>;
+
+   // new way using a signal
+   books = useSelect(BooksState.books);
 }
 ```
 
 ## Table of contents
 
-### Interfaces
-
-- [IBindAttributeOptions](../wiki/@bynary.composables.attribute.IBindAttributeOptions)
-- [IBindBooleanAttributeOptions](../wiki/@bynary.composables.attribute.IBindBooleanAttributeOptions)
-- [IUseAttributeOptions](../wiki/@bynary.composables.attribute.IUseAttributeOptions)
-- [IUseBooleanAttributeOptions](../wiki/@bynary.composables.attribute.IUseBooleanAttributeOptions)
-
 ### Functions
 
-- [bindAttribute](../wiki/@bynary.composables.attribute#bindattribute)
-- [bindBooleanAttribute](../wiki/@bynary.composables.attribute#bindbooleanattribute)
-- [useAttribute](../wiki/@bynary.composables.attribute#useattribute)
-- [useBooleanAttribute](../wiki/@bynary.composables.attribute#usebooleanattribute)
+- [useSelect](../wiki/@bynary.composables.attribute#useselect)
 
 ## Functions
 
-### bindAttribute
+### useSelect
 
-▸ **bindAttribute**\<`T`\>(`attributeName`, `value`, `options?`): `T`
+▸ **useSelect**\<`T`\>(`selector`): `Signal`\<`T`\>
 
-Binds an attribute to the host element or a different target element. Similar to `useAttribute`, but accepts a signal as an input instead of creating a new one and won't read the value from the template.
-Will return the signal that has been passed in.
+Selects a slice of data from the store.
+Uses Store#select internally and converts its observable to a signal.
+
+#### Type parameters
+
+| Name |
+| :------ |
+| `T` |
+
+#### Parameters
+
+| Name | Type | Description |
+| :------ | :------ | :------ |
+| `selector` | (`state`: `any`, ...`states`: `any`[]) => `T` | The selector function or key |
+
+#### Returns
+
+`Signal`\<`T`\>
+
+**`Example`**
+
+```ts
+@Component({
+   template: `
+     My books:
+     <ul>
+       <li *ngFor="let book of books()>{{ book }}</li>
+     </ul>
+    `
+})
+class BooksComponent {
+
+   // legacy way using an Observable
+   @Select(BooksState.books)
+   books$: Observable<string[]>;
+
+   // new way using a signal
+   books = useSelect(BooksState.books);
+}
+```
+
+#### Defined in
+
+[ngxs/src/select.composable.ts:7](https://github.com/bynaryDE/angular-extensions/blob/2c42140/libs/composables/ngxs/src/select.composable.ts#L7)
+
+▸ **useSelect**\<`T`\>(`selector`): `Signal`\<`T`\>
+
+Selects a slice of data from the store.
+Uses Store#select internally and converts its observable to a signal.
 
 #### Type parameters
 
 | Name | Type |
 | :------ | :------ |
-| `T` | extends `Signal`\<`undefined` \| ``null`` \| `string`\> |
+| `T` | `any` |
 
 #### Parameters
 
 | Name | Type | Description |
 | :------ | :------ | :------ |
-| `attributeName` | `string` | The name of the attribute |
-| `value` | `T` | The signal whose value should be bound |
-| `options?` | [`IBindAttributeOptions`](../wiki/@bynary.composables.attribute.IBindAttributeOptions) | A set of [options](../wiki/@bynary.composables.attribute.IBindAttributeOptions) |
+| `selector` | `string` \| `Type`\<`any`\> | The selector function or key |
 
 #### Returns
 
-`T`
+`Signal`\<`T`\>
 
 **`Example`**
 
 ```ts
-import { bindAttribute } from '@bynary/composables/attribute';
-
 @Component({
-    selector: 'my-component'
+   template: `
+     My books:
+     <ul>
+       <li *ngFor="let book of books()>{{ book }}</li>
+     </ul>
+    `
 })
-class MyComponent {
+class BooksComponent {
 
-    label = signal('foo');
+   // legacy way using an Observable
+   @Select(BooksState.books)
+   books$: Observable<string[]>;
 
-    constructor() {
-        bindAttribute('label', this.label);
-    }
+   // new way using a signal
+   books = useSelect(BooksState.books);
 }
-```
-
-will result in
-
-```html
-<my-component label="label"></my-component>
 ```
 
 #### Defined in
 
-[attribute/src/attribute.composable.ts:253](https://github.com/bynaryDE/angular-extensions/blob/bff8da2/libs/composables/attribute/src/attribute.composable.ts#L253)
+[ngxs/src/select.composable.ts:8](https://github.com/bynaryDE/angular-extensions/blob/2c42140/libs/composables/ngxs/src/select.composable.ts#L8)
 
-___
+▸ **useSelect**\<`T`\>(`selector`): `Signal`\<`T`\>
 
-### bindBooleanAttribute
-
-▸ **bindBooleanAttribute**\<`T`\>(`attributeName`, `value`, `options?`): `T`
-
-Binds the value of the given signal as a boolean attribute on the host element or a different target element.
+Selects a slice of data from the store.
+Uses Store#select internally and converts its observable to a signal.
 
 #### Type parameters
 
-| Name | Type |
-| :------ | :------ |
-| `T` | extends `Signal`\<`undefined` \| `boolean`\> |
+| Name |
+| :------ |
+| `T` |
 
 #### Parameters
 
 | Name | Type | Description |
 | :------ | :------ | :------ |
-| `attributeName` | `string` | The name of the attribute |
-| `value` | `T` | The signal to bind |
-| `options?` | [`IBindBooleanAttributeOptions`](../wiki/@bynary.composables.attribute.IBindBooleanAttributeOptions) | A set of [options](../wiki/@bynary.composables.attribute.IBindBooleanAttributeOptions) |
+| `selector` | `StateToken`\<`T`\> | The selector function or key |
 
 #### Returns
 
-`T`
+`Signal`\<`T`\>
 
 **`Example`**
 
 ```ts
-import { bindBooleanAttribute } from '@bynary/composables/attribute';
-
 @Component({
-    selector: 'my-component'
+   template: `
+     My books:
+     <ul>
+       <li *ngFor="let book of books()>{{ book }}</li>
+     </ul>
+    `
 })
-class MyComponent {
+class BooksComponent {
 
-    isDisabled = signal(false);
+   // legacy way using an Observable
+   @Select(BooksState.books)
+   books$: Observable<string[]>;
 
-    constructor() {
-        bindBooleanAttribute('disabled', this.isDisabled);
-    }
+   // new way using a signal
+   books = useSelect(BooksState.books);
 }
 ```
 
 #### Defined in
 
-[attribute/src/boolean-attribute.composable.ts:198](https://github.com/bynaryDE/angular-extensions/blob/bff8da2/libs/composables/attribute/src/boolean-attribute.composable.ts#L198)
-
-___
-
-### useAttribute
-
-▸ **useAttribute**(`attributeName`, `options?`): `WritableSignal`\<`string` \| ``null`` \| `undefined`\>
-
-Creates a signal that binds its value as an attribute on the host element or a different target element.
-
-#### Parameters
-
-| Name | Type | Description |
-| :------ | :------ | :------ |
-| `attributeName` | `string` | The name of the attribute |
-| `options?` | [`IUseAttributeOptions`](../wiki/@bynary.composables.attribute.IUseAttributeOptions) | A set of [options](../wiki/@bynary.composables.attribute.IUseAttributeOptions) |
-
-#### Returns
-
-`WritableSignal`\<`string` \| ``null`` \| `undefined`\>
-
-**`Example`**
-
-Default usage
-
-By default, this composable will read the value of the attribute from the usage in the template
-
-```ts
-import { useAttribute } from '@bynary/composables/attribute';
-
-@Component({
-    selector: 'my-component'
-})
-class MyComponent {
-
-    label = useAttribute('label');
-}
-```
-
-```html
-<my-component #myComponent label="foo"></my-component>
-```
-
-will result in
-
-```html
-<my-component label="foo"></my-component>
-```
-
-**`Example`**
-
-Programmatically setting the value
-
-You can also change the value of the attribute programmatically by using the returned signal:
-
-```ts
-import { useAttribute } from '@bynary/composables/attribute';
-
-@Component({
-    selector: 'my-component'
-})
-class MyComponent {
-
-    label = useAttribute('label');
-
-    constructor() {
-        this.label.set('programmatically set value');
-    }
-}
-```
-
-```html
-<my-component #myComponent></my-component>
-
-{{ myComponent.label }}
-```
-
-will result in
-
-```html
-<my-component label="programmatically set value"></my-component>
-
-programmatically set value
-```
-
-#### Defined in
-
-[attribute/src/attribute.composable.ts:203](https://github.com/bynaryDE/angular-extensions/blob/bff8da2/libs/composables/attribute/src/attribute.composable.ts#L203)
-
-___
-
-### useBooleanAttribute
-
-▸ **useBooleanAttribute**(`attributeName`, `options?`): `WritableSignal`\<`undefined` \| `boolean`\>
-
-Creates a signal that binds its value as a boolean attribute on the host element or a different target element.
-
-#### Parameters
-
-| Name | Type | Description |
-| :------ | :------ | :------ |
-| `attributeName` | `string` | The name of the attribute |
-| `options?` | [`IUseBooleanAttributeOptions`](../wiki/@bynary.composables.attribute.IUseBooleanAttributeOptions) | A set of [options](../wiki/@bynary.composables.attribute.IUseBooleanAttributeOptions) |
-
-#### Returns
-
-`WritableSignal`\<`undefined` \| `boolean`\>
-
-**`Example`**
-
-```ts
-import { useBooleanAttribute } from '@bynary/composables/attribute';
-
-@Component({
-    selector: 'my-component'
-})
-class MyComponent {
-
-    isDisabled = useBooleanAttribute('disabled');
-}
-```
-
-#### Defined in
-
-[attribute/src/boolean-attribute.composable.ts:159](https://github.com/bynaryDE/angular-extensions/blob/bff8da2/libs/composables/attribute/src/boolean-attribute.composable.ts#L159)
+[ngxs/src/select.composable.ts:9](https://github.com/bynaryDE/angular-extensions/blob/2c42140/libs/composables/ngxs/src/select.composable.ts#L9)
