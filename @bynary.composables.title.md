@@ -17,6 +17,9 @@ Composables for managing the title of the page.
 
 Binds the value of the signal to the title of the page.
 
+This composable currently does not listen for changes to the title of the page made by other means.
+It will only set the title of the page, not read it.
+
 #### Type parameters
 
 | Name | Type |
@@ -32,6 +35,8 @@ Binds the value of the signal to the title of the page.
 #### Returns
 
 `T`
+
+The passed in signal (`value` parameter)
 
 **`Example`**
 
@@ -51,7 +56,7 @@ class MyComponent {
 
 #### Defined in
 
-[title/src/title.composable.ts:24](https://github.com/bynaryDE/angular-extensions/blob/ea16e49/libs/composables/title/src/title.composable.ts#L24)
+[title/src/title.composable.ts:28](https://github.com/bynaryDE/angular-extensions/blob/b35e360/libs/composables/title/src/title.composable.ts#L28)
 
 ___
 
@@ -60,6 +65,9 @@ ___
 ▸ **useTitle**(`initialValue?`): `WritableSignal`\<`string`\>
 
 A signal to change the title of the page.
+
+This composable currently does not listen for changes to the title of the page made by other means.
+It will only set the title of the page, not read it.
 
 #### Parameters
 
@@ -70,6 +78,8 @@ A signal to change the title of the page.
 #### Returns
 
 `WritableSignal`\<`string`\>
+
+A signal to change the title of the page.
 
 **`Example`**
 
@@ -103,4 +113,4 @@ class MyComponent {
 
 #### Defined in
 
-[title/src/title.composable.ts:67](https://github.com/bynaryDE/angular-extensions/blob/ea16e49/libs/composables/title/src/title.composable.ts#L67)
+[title/src/title.composable.ts:75](https://github.com/bynaryDE/angular-extensions/blob/b35e360/libs/composables/title/src/title.composable.ts#L75)

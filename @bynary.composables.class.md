@@ -39,7 +39,7 @@ Composables to bind classes on elements.
 
 #### Defined in
 
-[class/src/classes.composable.ts:4](https://github.com/bynaryDE/angular-extensions/blob/ea16e49/libs/composables/class/src/classes.composable.ts#L4)
+[class/src/classes.composable.ts:4](https://github.com/bynaryDE/angular-extensions/blob/b35e360/libs/composables/class/src/classes.composable.ts#L4)
 
 ## Variables
 
@@ -51,7 +51,7 @@ Injection token for providing a base CSS class.
 
 #### Defined in
 
-[class/src/provide-base-class.ts:6](https://github.com/bynaryDE/angular-extensions/blob/ea16e49/libs/composables/class/src/provide-base-class.ts#L6)
+[class/src/provide-base-class.ts:6](https://github.com/bynaryDE/angular-extensions/blob/b35e360/libs/composables/class/src/provide-base-class.ts#L6)
 
 ## Functions
 
@@ -100,7 +100,7 @@ class MyComponent {
 <my-component></my-component>
 ```
 
-will result in
+This will output:
 
 ```html
 <my-component class="loading"></my-component>
@@ -108,7 +108,7 @@ will result in
 
 #### Defined in
 
-[class/src/class.composable.ts:109](https://github.com/bynaryDE/angular-extensions/blob/ea16e49/libs/composables/class/src/class.composable.ts#L109)
+[class/src/class.composable.ts:105](https://github.com/bynaryDE/angular-extensions/blob/b35e360/libs/composables/class/src/class.composable.ts#L105)
 
 ___
 
@@ -135,6 +135,8 @@ Will return the signal that has been passed in.
 
 `T`
 
+The passed in signal (`value` parameter)
+
 **`Example`**
 
 ```ts
@@ -156,7 +158,7 @@ class MyComponent {
 <my-component></my-component>
 ```
 
-will result in
+This will output:
 
 ```html
 <my-component class="my-component primary focusable"></my-component>
@@ -190,7 +192,7 @@ classesB.set([ 'a', 'b' ]); // <my-component class="baz a b"></my-component>
 
 #### Defined in
 
-[class/src/classes.composable.ts:128](https://github.com/bynaryDE/angular-extensions/blob/ea16e49/libs/composables/class/src/classes.composable.ts#L128)
+[class/src/classes.composable.ts:63](https://github.com/bynaryDE/angular-extensions/blob/b35e360/libs/composables/class/src/classes.composable.ts#L63)
 
 ___
 
@@ -221,6 +223,8 @@ To learn more about modifier classes, see [BEM](https://getbem.com/naming/#modif
 
 `T`
 
+The passed in signal (`apply` parameter)
+
 **`Example`**
 
 It is recommended to provide the base class via `provideBaseClass`
@@ -244,7 +248,7 @@ class MyComponent {
 }
 ```
 
-will result in
+This will output:
 
 ```html
 <my-component class="my-component my-component--is-loading"></my-component>
@@ -267,22 +271,24 @@ class MyComponent {
     constructor() {
         bindModifier('is-loading', this.isLoading, { baseClass: 'my-component' });
     }
-
-    stopLoading() {
-        this.isLoading.set(false); // Will remove the `my-component--is-loading` class
-    }
 }
 ```
 
-will result in
+This will output:
 
 ```html
 <my-component class="my-component my-component--is-loading"></my-component>
 ```
 
+Setting `isLoading` to `false` will remove the modifier class:
+
+```
+this.isLoading.set(false); // <my-component class="my-component"></my-component>
+```
+
 #### Defined in
 
-[class/src/modifier.composable.ts:132](https://github.com/bynaryDE/angular-extensions/blob/ea16e49/libs/composables/class/src/modifier.composable.ts#L132)
+[class/src/modifier.composable.ts:112](https://github.com/bynaryDE/angular-extensions/blob/b35e360/libs/composables/class/src/modifier.composable.ts#L112)
 
 ___
 
@@ -310,6 +316,8 @@ Binds the value of the given signal to the host element as a modifier class.
 
 `T`
 
+The passed in signal (`modifier` parameter)
+
 **`Example`**
 
 ```ts
@@ -331,21 +339,25 @@ class MyComponent {
 }
 ```
 
-will result in
+This will output:
 
 ```html
 <my-component class="my-component my-component--red"></my-component>
 ```
 
-a change of color will change the corresponding modifier class:
+A change of color will change the corresponding modifier class:
 
 ```ts
 color.set('blue'); // <my-component class="my-component my-component--blue"></my-component>
 ```
 
+**`Throws`**
+
+Error - If no base class was provided via `options.baseClass` or via `provideBaseClass`
+
 #### Defined in
 
-[class/src/modifier-group.composable.ts:124](https://github.com/bynaryDE/angular-extensions/blob/ea16e49/libs/composables/class/src/modifier-group.composable.ts#L124)
+[class/src/modifier-group.composable.ts:101](https://github.com/bynaryDE/angular-extensions/blob/b35e360/libs/composables/class/src/modifier-group.composable.ts#L101)
 
 ___
 
@@ -391,10 +403,11 @@ class MyComponent {
 }
 
 @param baseClass - The base class to provide.
+@returns A provider for the {@link BASE_CLASS} token.
 
 #### Defined in
 
-[class/src/provide-base-class.ts:30](https://github.com/bynaryDE/angular-extensions/blob/ea16e49/libs/composables/class/src/provide-base-class.ts#L30)
+[class/src/provide-base-class.ts:31](https://github.com/bynaryDE/angular-extensions/blob/b35e360/libs/composables/class/src/provide-base-class.ts#L31)
 
 ___
 
@@ -432,7 +445,7 @@ class MyComponent {
 <my-component></my-component>
 ```
 
-will result in
+This will output:
 
 ```html
 <my-component class="loading"></my-component>
@@ -440,7 +453,7 @@ will result in
 
 #### Defined in
 
-[class/src/class.composable.ts:66](https://github.com/bynaryDE/angular-extensions/blob/ea16e49/libs/composables/class/src/class.composable.ts#L66)
+[class/src/class.composable.ts:65](https://github.com/bynaryDE/angular-extensions/blob/b35e360/libs/composables/class/src/class.composable.ts#L65)
 
 ___
 
@@ -460,6 +473,8 @@ Creates a signal that binds its value as a set of classes on the host element.
 
 `WritableSignal`\<`string` \| `string`[]\>
 
+A signal that binds its value as a set of classes on the host element
+
 **`Example`**
 
 Default usage
@@ -478,7 +493,7 @@ class MyComponent {
 <my-component #myComponent></my-component>
 ```
 
-will result in
+This will output:
 
 ```html
 <my-component class="my-component primary focusable"></my-component>
@@ -523,7 +538,7 @@ class MyComponent {
 
 #### Defined in
 
-[class/src/classes.composable.ts:66](https://github.com/bynaryDE/angular-extensions/blob/ea16e49/libs/composables/class/src/classes.composable.ts#L66)
+[class/src/classes.composable.ts:149](https://github.com/bynaryDE/angular-extensions/blob/b35e360/libs/composables/class/src/classes.composable.ts#L149)
 
 ___
 
@@ -544,9 +559,11 @@ Creates a signal that allows to toggle the given modifier class on the host elem
 
 `WritableSignal`\<`boolean`\>
 
+A signal that allows to toggle the given modifier class on the host element
+
 #### Defined in
 
-[class/src/modifier.composable.ts:195](https://github.com/bynaryDE/angular-extensions/blob/ea16e49/libs/composables/class/src/modifier.composable.ts#L195)
+[class/src/modifier.composable.ts:171](https://github.com/bynaryDE/angular-extensions/blob/b35e360/libs/composables/class/src/modifier.composable.ts#L171)
 
 ___
 
@@ -573,6 +590,8 @@ Creates a signal that binds its value as a modifier class on the host element.
 
 `WritableSignal`\<`Modifier`\>
 
+A signal that binds its value as a modifier class on the host element
+
 **`Example`**
 
 ```ts
@@ -590,7 +609,7 @@ class MyComponent {
 }
 ```
 
-will result in
+This will output:
 
 ```html
 <my-component class="my-component my-component--red"></my-component>
@@ -602,6 +621,10 @@ a change of color will change the corresponding modifier class:
 color.set('blue'); // <my-component class="my-component my-component--blue"></my-component>
 ```
 
+**`Throws`**
+
+Error - If no base class was provided via `options.baseClass` or via `provideBaseClass`
+
 #### Defined in
 
-[class/src/modifier-group.composable.ts:186](https://github.com/bynaryDE/angular-extensions/blob/ea16e49/libs/composables/class/src/modifier-group.composable.ts#L186)
+[class/src/modifier-group.composable.ts:158](https://github.com/bynaryDE/angular-extensions/blob/b35e360/libs/composables/class/src/modifier-group.composable.ts#L158)

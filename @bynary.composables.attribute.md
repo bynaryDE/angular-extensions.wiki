@@ -36,7 +36,7 @@ class BooksComponent {
 
 ▸ **useSelect**\<`T`\>(`selector`): `Signal`\<`T`\>
 
-Selects a slice of data from the store.
+Selects a slice of data from an Store NGXS store.
 Uses Store#select internally and converts its observable to a signal.
 
 #### Type parameters
@@ -55,6 +55,8 @@ Uses Store#select internally and converts its observable to a signal.
 
 `Signal`\<`T`\>
 
+A signal holding the selected slice of state
+
 **`Example`**
 
 ```ts
@@ -79,11 +81,11 @@ class BooksComponent {
 
 #### Defined in
 
-[ngxs/src/select.composable.ts:7](https://github.com/bynaryDE/angular-extensions/blob/ea16e49/libs/composables/ngxs/src/select.composable.ts#L7)
+[ngxs/src/select.composable.ts:7](https://github.com/bynaryDE/angular-extensions/blob/b35e360/libs/composables/ngxs/src/select.composable.ts#L7)
 
 ▸ **useSelect**\<`T`\>(`selector`): `Signal`\<`T`\>
 
-Selects a slice of data from the store.
+Selects a slice of data from an Store NGXS store.
 Uses Store#select internally and converts its observable to a signal.
 
 #### Type parameters
@@ -102,6 +104,8 @@ Uses Store#select internally and converts its observable to a signal.
 
 `Signal`\<`T`\>
 
+A signal holding the selected slice of state
+
 **`Example`**
 
 ```ts
@@ -126,11 +130,11 @@ class BooksComponent {
 
 #### Defined in
 
-[ngxs/src/select.composable.ts:8](https://github.com/bynaryDE/angular-extensions/blob/ea16e49/libs/composables/ngxs/src/select.composable.ts#L8)
+[ngxs/src/select.composable.ts:8](https://github.com/bynaryDE/angular-extensions/blob/b35e360/libs/composables/ngxs/src/select.composable.ts#L8)
 
 ▸ **useSelect**\<`T`\>(`selector`): `Signal`\<`T`\>
 
-Selects a slice of data from the store.
+Selects a slice of data from an Store NGXS store.
 Uses Store#select internally and converts its observable to a signal.
 
 #### Type parameters
@@ -149,6 +153,8 @@ Uses Store#select internally and converts its observable to a signal.
 
 `Signal`\<`T`\>
 
+A signal holding the selected slice of state
+
 **`Example`**
 
 ```ts
@@ -173,4 +179,4 @@ class BooksComponent {
 
 #### Defined in
 
-[ngxs/src/select.composable.ts:9](https://github.com/bynaryDE/angular-extensions/blob/ea16e49/libs/composables/ngxs/src/select.composable.ts#L9)
+[ngxs/src/select.composable.ts:9](https://github.com/bynaryDE/angular-extensions/blob/b35e360/libs/composables/ngxs/src/select.composable.ts#L9)

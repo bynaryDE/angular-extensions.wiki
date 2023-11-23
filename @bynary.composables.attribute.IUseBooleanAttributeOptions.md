@@ -32,7 +32,9 @@ The default value of the attribute, as a fallback, when no initial value has bee
 Applying a default value
 ```ts
 const isDisabled = useBooleanAttribute('disabled', { defaultValue: true });
-// or
+```
+Or with `bindBooleanAttribute`:
+```ts
 const isDisabled = signal<boolean | undefined>(undefined);
 bindBooleanAttribute('disabled', isDisabled, { defaultValue: true });
 ```
@@ -40,7 +42,7 @@ bindBooleanAttribute('disabled', isDisabled, { defaultValue: true });
 <my-component></my-component>
 ```
 
-will result in
+This will output:
 
 ```html
 <my-component disabled></my-component>
@@ -50,16 +52,18 @@ will result in
 
 Will not override if a value has been explicitly assigned in the DOM
 ```ts
-const isDisabled = useAttribute('disabled', { defaultValue: false });
-// or
+const isDisabled = useBooleanAttribute('disabled', { defaultValue: false });
+```
+Or with `bindBooleanAttribute`:
+```ts
 const isDisabled = signal<boolean | undefined>(undefined);
-bindAttribute('disabled', isDisabled, { defaultValue: false });
+bindBooleanAttribute('disabled', isDisabled, { defaultValue: false });
 ```
 ```html
 <my-component disabled></my-component>
 ```
 
-will result in
+This will output:
 
 ```html
 <my-component disabled></my-component>
@@ -71,7 +75,7 @@ will result in
 
 #### Defined in
 
-[attribute/src/boolean-attribute.composable.ts:67](https://github.com/bynaryDE/angular-extensions/blob/ea16e49/libs/composables/attribute/src/boolean-attribute.composable.ts#L67)
+[attribute/src/boolean-attribute.composable.ts:73](https://github.com/bynaryDE/angular-extensions/blob/b35e360/libs/composables/attribute/src/boolean-attribute.composable.ts#L73)
 
 ___
 
@@ -90,7 +94,7 @@ const isDisabled = useBooleanAttribute('disabled', { initialValue: false });
 <my-component #myComponent disabled></my-component>
 ```
 
-will result in
+This will output:
 
 ```html
 <my-component></my-component>
@@ -98,7 +102,7 @@ will result in
 
 #### Defined in
 
-[attribute/src/boolean-attribute.composable.ts:104](https://github.com/bynaryDE/angular-extensions/blob/ea16e49/libs/composables/attribute/src/boolean-attribute.composable.ts#L104)
+[attribute/src/boolean-attribute.composable.ts:112](https://github.com/bynaryDE/angular-extensions/blob/b35e360/libs/composables/attribute/src/boolean-attribute.composable.ts#L112)
 
 ___
 
@@ -114,12 +118,14 @@ a namespace `xyz` will result in an attribute `xyz:<attribute-name>`:
 
 ```ts
 const isDisabled = useBooleanAttribute('disabled', { namespace: 'xyz', initialValue: true });
-// or
+```
+Or with `bindBooleanAttribute`:
+```ts
 const isDisabled = signal(true);
 bindBooleanAttribute('disabled', isDisabled, { namespace: 'xyz' });
 ```
 
-will result in
+This will output:
 
 ```html
 <my-component xyz:disabled></my-component>
@@ -131,7 +137,7 @@ will result in
 
 #### Defined in
 
-[attribute/src/boolean-attribute.composable.ts:28](https://github.com/bynaryDE/angular-extensions/blob/ea16e49/libs/composables/attribute/src/boolean-attribute.composable.ts#L28)
+[attribute/src/boolean-attribute.composable.ts:30](https://github.com/bynaryDE/angular-extensions/blob/b35e360/libs/composables/attribute/src/boolean-attribute.composable.ts#L30)
 
 ___
 
@@ -145,7 +151,9 @@ The target element on which the attribute should be bound. Can be any HTMLElemen
 
 ```ts
 const isDisabled = useBooleanAttribute('disabled', { target: document.body });
-// or
+```
+Or with `bindBooleanAttribute`:
+```
 const isDisabled = signal<boolean | undefined>(undefined);
 bindBooleanAttribute('disabled', isDisabled, { target: document.body });
 ```
@@ -156,4 +164,4 @@ bindBooleanAttribute('disabled', isDisabled, { target: document.body });
 
 #### Defined in
 
-[attribute/src/boolean-attribute.composable.ts:80](https://github.com/bynaryDE/angular-extensions/blob/ea16e49/libs/composables/attribute/src/boolean-attribute.composable.ts#L80)
+[attribute/src/boolean-attribute.composable.ts:88](https://github.com/bynaryDE/angular-extensions/blob/b35e360/libs/composables/attribute/src/boolean-attribute.composable.ts#L88)

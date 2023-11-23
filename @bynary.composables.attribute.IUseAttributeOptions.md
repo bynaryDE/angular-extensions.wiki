@@ -33,13 +33,13 @@ Applying a default value
 ```ts
 const label = useAttribute('label', { defaultValue: 'baz' });
 ```
-or
+Or with `bindAttribute`
 ```ts
 const label = signal<string | undefined>(undefined);
 bindAttribute('label', label, { defaultValue: 'baz' });
 ```
 
-will result in
+Either of the above will output:
 
 ```html
 <my-component label="baz"></my-component>
@@ -51,13 +51,13 @@ Will not override if a value has been explicitly assigned in the DOM
 ```ts
 const label = useAttribute('label', { defaultValue: 'baz' });
 ```
-or
+Or with `bindAttribute`
 ```ts
 const label = signal<string | undefined>(undefined);
 bindAttribute('label', mySignal, { defaultValue: 'baz' });
 ```
 
-will result in
+Either of the above will output:
 
 ```html
 <my-component label="foo"></my-component>
@@ -69,7 +69,7 @@ will result in
 
 #### Defined in
 
-[attribute/src/attribute.composable.ts:65](https://github.com/bynaryDE/angular-extensions/blob/ea16e49/libs/composables/attribute/src/attribute.composable.ts#L65)
+[attribute/src/attribute.composable.ts:65](https://github.com/bynaryDE/angular-extensions/blob/b35e360/libs/composables/attribute/src/attribute.composable.ts#L65)
 
 ___
 
@@ -84,12 +84,11 @@ The initial value of the attribute, overriding the value assigned in the DOM
 ```ts
 const label = useAttribute('label', { initialValue: 'bar' });
 ```
-
 ```html
 <my-component #myComponent label="foo"></my-component>
 ```
 
-will result in
+This will output:
 
 ```html
 <my-component label="bar"></my-component>
@@ -97,7 +96,7 @@ will result in
 
 #### Defined in
 
-[attribute/src/attribute.composable.ts:109](https://github.com/bynaryDE/angular-extensions/blob/ea16e49/libs/composables/attribute/src/attribute.composable.ts#L109)
+[attribute/src/attribute.composable.ts:108](https://github.com/bynaryDE/angular-extensions/blob/b35e360/libs/composables/attribute/src/attribute.composable.ts#L108)
 
 ___
 
@@ -109,18 +108,18 @@ The namespace of the attribute
 
 **`Example`**
 
-a namespace `xyz` will result in an attribute `my:<attribute-name>`:
+A namespace `xyz` will result in an attribute `my:<attribute-name>`:
 
 ```ts
 const label = useAttribute('label', { namespace: 'xyz', initialValue: 'baz' });
 ```
-or
+Or with `bindAttribute`
 ```ts
 const label = signal('baz');
 bindAttribute('label', mySignal, { namespace: 'xyz' });
 ```
 
-will result in
+Either of the above will output:
 
 ```html
 <my-component xyz:label="baz"></my-component>
@@ -132,7 +131,7 @@ will result in
 
 #### Defined in
 
-[attribute/src/attribute.composable.ts:28](https://github.com/bynaryDE/angular-extensions/blob/ea16e49/libs/composables/attribute/src/attribute.composable.ts#L28)
+[attribute/src/attribute.composable.ts:28](https://github.com/bynaryDE/angular-extensions/blob/b35e360/libs/composables/attribute/src/attribute.composable.ts#L28)
 
 ___
 
@@ -162,4 +161,4 @@ class MyComponent {
 
 #### Defined in
 
-[attribute/src/attribute.composable.ts:83](https://github.com/bynaryDE/angular-extensions/blob/ea16e49/libs/composables/attribute/src/attribute.composable.ts#L83)
+[attribute/src/attribute.composable.ts:83](https://github.com/bynaryDE/angular-extensions/blob/b35e360/libs/composables/attribute/src/attribute.composable.ts#L83)

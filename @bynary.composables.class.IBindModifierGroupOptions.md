@@ -8,54 +8,21 @@ A set of options for [bindModifierGroup](../wiki/@bynary.composables.class#bindm
 
 ### Properties
 
-- [applyBaseClass](../wiki/@bynary.composables.class.IBindModifierGroupOptions#applybaseclass)
 - [baseClass](../wiki/@bynary.composables.class.IBindModifierGroupOptions#baseclass)
 - [prefix](../wiki/@bynary.composables.class.IBindModifierGroupOptions#prefix)
 
 ## Properties
 
-### applyBaseClass
-
-• `Optional` **applyBaseClass**: `boolean`
-
-Whether to apply the base class to the host element. Defaults to `true`
-
-**`Example`**
-
-If `true` or not defined, the base class will be applied to the host element, no matter the signal's value:
-
-```ts
-const color = signal('red');
-
-bindModifierGroup(color, { baseClass: 'my-button' }); // <my-component class="my-button my-button--red"></my-component>
-```
-
-**`Example`**
-
-If `false`, the base class will not be applied to the host element, no matter the signal's value:
-
-```ts
-const color = signal('red');
-
-bindModifierGroup(color, { baseClass: 'my-button', applyBaseClass: false }); // <my-component class="my-button--red"></my-component>
-```
-
-#### Defined in
-
-[class/src/modifier-group.composable.ts:50](https://github.com/bynaryDE/angular-extensions/blob/ea16e49/libs/composables/class/src/modifier-group.composable.ts#L50)
-
-___
-
 ### baseClass
 
 • `Optional` **baseClass**: `string`
 
-The base class. There is usually one base class per component.
+The base CSS class used to create a modifier-class. There is usually one base class per component: `<base-class>--<modifier>`
 
-While you're always able to explicitly set a base class vie the options, it's recommended to use the [provideBaseClass](../wiki/@bynary.composables.class#providebaseclass) function to provide the base class to the component.
+While you're always able to explicitly set a base class via the options, it's recommended to use the [provideBaseClass](../wiki/@bynary.composables.class#providebaseclass) function to provide the base class to the component.
 Especially, when using [useModifier](../wiki/@bynary.composables.class#usemodifier) or [useModifierGroup](../wiki/@bynary.composables.class#usemodifiergroup) multiple times in one directive or component.
 
-WARNING: If you don't provide a base class either via `options.baseClass` or via `provideBaseClass`, an error will be thrown!
+WARNING: If you don't provide a base class either via `options.baseClass` or via [provideBaseClass](../wiki/@bynary.composables.class#providebaseclass), an error will be thrown!
 
 **`Example`**
 
@@ -67,7 +34,7 @@ bindModifierGroup(color, { baseClass: 'my-button' }); // <my-component class="my
 
 #### Defined in
 
-[class/src/modifier-group.composable.ts:27](https://github.com/bynaryDE/angular-extensions/blob/ea16e49/libs/composables/class/src/modifier-group.composable.ts#L27)
+[class/src/modifier-group.composable.ts:26](https://github.com/bynaryDE/angular-extensions/blob/b35e360/libs/composables/class/src/modifier-group.composable.ts#L26)
 
 ___
 
@@ -75,7 +42,7 @@ ___
 
 • `Optional` **prefix**: `string`
 
-A prefix to prepend to the modifier class.
+A prefix to prepend to the modifier when creating the modifier class: `<base-class>--<prefix>-<modifier>`
 
 **`Example`**
 
@@ -95,4 +62,4 @@ useModifierGroup('primary', { baseClass: 'button', prefix: 'color' }); // <my-co
 
 #### Defined in
 
-[class/src/modifier-group.composable.ts:69](https://github.com/bynaryDE/angular-extensions/blob/ea16e49/libs/composables/class/src/modifier-group.composable.ts#L69)
+[class/src/modifier-group.composable.ts:45](https://github.com/bynaryDE/angular-extensions/blob/b35e360/libs/composables/class/src/modifier-group.composable.ts#L45)

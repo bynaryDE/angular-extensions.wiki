@@ -27,9 +27,11 @@ Composables to observe events and changes
 
 Ƭ **ColorScheme**: ``"light"`` \| ``"dark"``
 
+The possible color schemes
+
 #### Defined in
 
-[observer/src/color-scheme.composable.ts:5](https://github.com/bynaryDE/angular-extensions/blob/ea16e49/libs/composables/observer/src/color-scheme.composable.ts#L5)
+[observer/src/color-scheme.composable.ts:8](https://github.com/bynaryDE/angular-extensions/blob/b35e360/libs/composables/observer/src/color-scheme.composable.ts#L8)
 
 ## Functions
 
@@ -68,10 +70,11 @@ const isHandset = useBreakpoint(Breakpoints.Handset);
 ``
 
 @param breakpoint - The breakpoint to match
+@returns A signal holding whether the given breakpoint matches
 
 #### Defined in
 
-[observer/src/breakpoint.composable.ts:25](https://github.com/bynaryDE/angular-extensions/blob/ea16e49/libs/composables/observer/src/breakpoint.composable.ts#L25)
+[observer/src/breakpoint.composable.ts:26](https://github.com/bynaryDE/angular-extensions/blob/b35e360/libs/composables/observer/src/breakpoint.composable.ts#L26)
 
 ___
 
@@ -137,7 +140,7 @@ resolved(); // 'light' <- will default to preferred
 
 #### Defined in
 
-[observer/src/color-scheme.composable.ts:97](https://github.com/bynaryDE/angular-extensions/blob/ea16e49/libs/composables/observer/src/color-scheme.composable.ts#L97)
+[observer/src/color-scheme.composable.ts:107](https://github.com/bynaryDE/angular-extensions/blob/b35e360/libs/composables/observer/src/color-scheme.composable.ts#L107)
 
 ___
 
@@ -157,6 +160,8 @@ Creates a signal that emits the current directionality
 
 `WritableSignal`\<`Direction`\>
 
+A signal holding the current directionality
+
 **`Example`**
 
 ```ts
@@ -172,7 +177,7 @@ target.setAttribute('dir', 'rtl'); // direction() === 'rtl'
 
 #### Defined in
 
-[observer/src/directionality.composable.ts:49](https://github.com/bynaryDE/angular-extensions/blob/ea16e49/libs/composables/observer/src/directionality.composable.ts#L49)
+[observer/src/directionality.composable.ts:50](https://github.com/bynaryDE/angular-extensions/blob/b35e360/libs/composables/observer/src/directionality.composable.ts#L50)
 
 ___
 
@@ -202,6 +207,8 @@ By default, the target is the ElementRef#nativeElement native element of the cur
 
 `Signal`\<`undefined` \| `EventType`\<`Target`, `Name`\>\>
 
+A signal holding the last detected event of the given type
+
 **`Example`**
 
 ```ts
@@ -217,7 +224,7 @@ const mouseEnter = useEvent('mouseenter', myChildElement);
 
 #### Defined in
 
-[observer/src/event.composable.ts:24](https://github.com/bynaryDE/angular-extensions/blob/ea16e49/libs/composables/observer/src/event.composable.ts#L24)
+[observer/src/event.composable.ts:24](https://github.com/bynaryDE/angular-extensions/blob/b35e360/libs/composables/observer/src/event.composable.ts#L24)
 
 ___
 
@@ -237,6 +244,8 @@ Returns a signal that tracks whether the given media query matches.
 
 `Signal`\<`boolean`\>
 
+A signal holding whether the given media query matches
+
 **`See`**
 
 https://developer.mozilla.org/en-US/docs/Web/API/Window/matchMedia
@@ -249,7 +258,7 @@ const isPortrait = useMediaQuery('(orientation: portrait)');
 
 #### Defined in
 
-[observer/src/media-query.composable.ts:17](https://github.com/bynaryDE/angular-extensions/blob/ea16e49/libs/composables/observer/src/media-query.composable.ts#L17)
+[observer/src/media-query.composable.ts:18](https://github.com/bynaryDE/angular-extensions/blob/b35e360/libs/composables/observer/src/media-query.composable.ts#L18)
 
 ___
 
@@ -267,6 +276,8 @@ The possible values are
 
 `Signal`\<``null`` \| [`ColorScheme`](../wiki/@bynary.composables.observer#colorscheme)\>
 
+A signal holding the preferred color scheme of the browser
+
 **`Example`**
 
 ```ts
@@ -279,4 +290,4 @@ preferred(); // 'light'
 
 #### Defined in
 
-[observer/src/color-scheme.composable.ts:47](https://github.com/bynaryDE/angular-extensions/blob/ea16e49/libs/composables/observer/src/color-scheme.composable.ts#L47)
+[observer/src/color-scheme.composable.ts:57](https://github.com/bynaryDE/angular-extensions/blob/b35e360/libs/composables/observer/src/color-scheme.composable.ts#L57)

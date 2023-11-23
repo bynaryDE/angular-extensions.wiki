@@ -42,6 +42,8 @@ When the value in the storage changes, the signal will be updated.
 
 `T`
 
+The passed in signal (`value` parameter)
+
 **`Example`**
 
 ```ts
@@ -59,7 +61,7 @@ localStorage.setItem('name', 'Mary'); // name() === 'Mary';
 
 #### Defined in
 
-[storage/src/bind-storage.composable.ts:44](https://github.com/bynaryDE/angular-extensions/blob/ea16e49/libs/composables/storage/src/bind-storage.composable.ts#L44)
+[storage/src/bind-storage.composable.ts:49](https://github.com/bynaryDE/angular-extensions/blob/b35e360/libs/composables/storage/src/bind-storage.composable.ts#L49)
 
 ___
 
@@ -88,6 +90,8 @@ When the value in the storage changes, the signal will be updated.
 
 `WritableSignal`\<``null`` \| `T`\>
 
+A signal that is synced with the given storage
+
 **`Example`**
 
 ```ts
@@ -103,4 +107,4 @@ localStorage.setItem('name', 'Mary'); // name() === 'Mary';
 
 #### Defined in
 
-[storage/src/use-storage.composable.ts:52](https://github.com/bynaryDE/angular-extensions/blob/ea16e49/libs/composables/storage/src/use-storage.composable.ts#L52)
+[storage/src/use-storage.composable.ts:53](https://github.com/bynaryDE/angular-extensions/blob/b35e360/libs/composables/storage/src/use-storage.composable.ts#L53)
