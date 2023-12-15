@@ -40,7 +40,7 @@ The initial value to use for the storage.
 
 #### Defined in
 
-[storage/src/use-storage.composable.ts:13](https://github.com/bynaryDE/angular-extensions/blob/ab946e9/libs/composables/storage/src/use-storage.composable.ts#L13)
+[storage/src/use-storage.composable.ts:13](https://github.com/bynaryDE/angular-extensions/blob/5dd6393/libs/composables/storage/src/use-storage.composable.ts#L13)
 
 ___
 
@@ -63,7 +63,7 @@ false
 
 #### Defined in
 
-[storage/src/read-from-storage.composable.ts:15](https://github.com/bynaryDE/angular-extensions/blob/ab946e9/libs/composables/storage/src/read-from-storage.composable.ts#L15)
+[storage/src/read-from-storage.composable.ts:15](https://github.com/bynaryDE/angular-extensions/blob/5dd6393/libs/composables/storage/src/read-from-storage.composable.ts#L15)
 
 ___
 
@@ -85,4 +85,4 @@ localStorage
 
 #### Defined in
 
-[storage/src/base-storage.ts:11](https://github.com/bynaryDE/angular-extensions/blob/ab946e9/libs/composables/storage/src/base-storage.ts#L11)
+[storage/src/base-storage.ts:11](https://github.com/bynaryDE/angular-extensions/blob/5dd6393/libs/composables/storage/src/base-storage.ts#L11)
