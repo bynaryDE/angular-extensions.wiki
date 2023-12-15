@@ -29,7 +29,6 @@ The default value of the attribute, as a fallback, when no initial value has bee
 
 **`Example`**
 
-Applying a default value
 ```ts
 const label = useAttribute('label', { defaultValue: 'baz' });
 ```
@@ -47,7 +46,6 @@ Either of the above will output:
 
 **`Example`**
 
-Will not override if a value has been explicitly assigned in the DOM
 ```ts
 const label = useAttribute('label', { defaultValue: 'baz' });
 ```
@@ -69,7 +67,7 @@ Either of the above will output:
 
 #### Defined in
 
-[attribute/src/attribute.composable.ts:65](https://github.com/bynaryDE/angular-extensions/blob/5dd6393/libs/composables/attribute/src/attribute.composable.ts#L65)
+[attribute/src/attribute.composable.ts:65](https://github.com/bynaryDE/angular-extensions/blob/dc79cc8/libs/composables/attribute/src/attribute.composable.ts#L65)
 
 ___
 
@@ -96,7 +94,7 @@ This will output:
 
 #### Defined in
 
-[attribute/src/attribute.composable.ts:108](https://github.com/bynaryDE/angular-extensions/blob/5dd6393/libs/composables/attribute/src/attribute.composable.ts#L108)
+[attribute/src/attribute.composable.ts:108](https://github.com/bynaryDE/angular-extensions/blob/dc79cc8/libs/composables/attribute/src/attribute.composable.ts#L108)
 
 ___
 
@@ -131,13 +129,13 @@ Either of the above will output:
 
 #### Defined in
 
-[attribute/src/attribute.composable.ts:28](https://github.com/bynaryDE/angular-extensions/blob/5dd6393/libs/composables/attribute/src/attribute.composable.ts#L28)
+[attribute/src/attribute.composable.ts:28](https://github.com/bynaryDE/angular-extensions/blob/dc79cc8/libs/composables/attribute/src/attribute.composable.ts#L28)
 
 ___
 
 ### target
 
-• `Optional` **target**: [`Element`]( https://developer.mozilla.org/en-US/docs/Web/API/Element )
+• `Optional` **target**: [`Element`]( https://developer.mozilla.org/docs/Web/API/Element )
 
 The target element on which the attribute should be bound
 
@@ -161,4 +159,4 @@ class MyComponent {
 
 #### Defined in
 
-[attribute/src/attribute.composable.ts:83](https://github.com/bynaryDE/angular-extensions/blob/5dd6393/libs/composables/attribute/src/attribute.composable.ts#L83)
+[attribute/src/attribute.composable.ts:83](https://github.com/bynaryDE/angular-extensions/blob/dc79cc8/libs/composables/attribute/src/attribute.composable.ts#L83)

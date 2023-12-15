@@ -39,7 +39,7 @@ Composables to bind classes on elements.
 
 #### Defined in
 
-[class/src/classes.composable.ts:4](https://github.com/bynaryDE/angular-extensions/blob/5dd6393/libs/composables/class/src/classes.composable.ts#L4)
+[class/src/classes.composable.ts:4](https://github.com/bynaryDE/angular-extensions/blob/dc79cc8/libs/composables/class/src/classes.composable.ts#L4)
 
 ## Variables
 
@@ -51,7 +51,7 @@ Injection token for providing a base CSS class.
 
 #### Defined in
 
-[class/src/provide-base-class.ts:6](https://github.com/bynaryDE/angular-extensions/blob/5dd6393/libs/composables/class/src/provide-base-class.ts#L6)
+[class/src/provide-base-class.ts:6](https://github.com/bynaryDE/angular-extensions/blob/dc79cc8/libs/composables/class/src/provide-base-class.ts#L6)
 
 ## Functions
 
@@ -108,7 +108,7 @@ This will output:
 
 #### Defined in
 
-[class/src/class.composable.ts:105](https://github.com/bynaryDE/angular-extensions/blob/5dd6393/libs/composables/class/src/class.composable.ts#L105)
+[class/src/class.composable.ts:105](https://github.com/bynaryDE/angular-extensions/blob/dc79cc8/libs/composables/class/src/class.composable.ts#L105)
 
 ___
 
@@ -192,7 +192,7 @@ classesB.set([ 'a', 'b' ]); // <my-component class="baz a b"></my-component>
 
 #### Defined in
 
-[class/src/classes.composable.ts:63](https://github.com/bynaryDE/angular-extensions/blob/5dd6393/libs/composables/class/src/classes.composable.ts#L63)
+[class/src/classes.composable.ts:63](https://github.com/bynaryDE/angular-extensions/blob/dc79cc8/libs/composables/class/src/classes.composable.ts#L63)
 
 ___
 
@@ -288,7 +288,7 @@ this.isLoading.set(false); // <my-component class="my-component"></my-component>
 
 #### Defined in
 
-[class/src/modifier.composable.ts:112](https://github.com/bynaryDE/angular-extensions/blob/5dd6393/libs/composables/class/src/modifier.composable.ts#L112)
+[class/src/modifier.composable.ts:112](https://github.com/bynaryDE/angular-extensions/blob/dc79cc8/libs/composables/class/src/modifier.composable.ts#L112)
 
 ___
 
@@ -357,7 +357,7 @@ Error - If no base class was provided via `options.baseClass` or via `provideBas
 
 #### Defined in
 
-[class/src/modifier-group.composable.ts:101](https://github.com/bynaryDE/angular-extensions/blob/5dd6393/libs/composables/class/src/modifier-group.composable.ts#L101)
+[class/src/modifier-group.composable.ts:101](https://github.com/bynaryDE/angular-extensions/blob/dc79cc8/libs/composables/class/src/modifier-group.composable.ts#L101)
 
 ___
 
@@ -407,7 +407,7 @@ class MyComponent {
 
 #### Defined in
 
-[class/src/provide-base-class.ts:31](https://github.com/bynaryDE/angular-extensions/blob/5dd6393/libs/composables/class/src/provide-base-class.ts#L31)
+[class/src/provide-base-class.ts:31](https://github.com/bynaryDE/angular-extensions/blob/dc79cc8/libs/composables/class/src/provide-base-class.ts#L31)
 
 ___
 
@@ -453,7 +453,7 @@ This will output:
 
 #### Defined in
 
-[class/src/class.composable.ts:65](https://github.com/bynaryDE/angular-extensions/blob/5dd6393/libs/composables/class/src/class.composable.ts#L65)
+[class/src/class.composable.ts:65](https://github.com/bynaryDE/angular-extensions/blob/dc79cc8/libs/composables/class/src/class.composable.ts#L65)
 
 ___
 
@@ -477,7 +477,6 @@ A signal that binds its value as a set of classes on the host element
 
 **`Example`**
 
-Default usage
 ```ts
 import { useClasses } from '@bynary/composables/class';
 
@@ -501,7 +500,6 @@ This will output:
 
 **`Example`**
 
-String input
 You may also pass a string as the initial value. The string will be split by spaces and each part will be added as a class.
 Multiple spaces will be ignored.
 
@@ -510,8 +508,6 @@ const classes = useClasses('my-component primary    focusable');
 ```
 
 **`Example`**
-
-Programmatically set the value
 
 By changing the value of the signal, you can add / remove classes programmatically.
 Each previously set class will be removed and the new classes will be added.
@@ -538,7 +534,7 @@ class MyComponent {
 
 #### Defined in
 
-[class/src/classes.composable.ts:149](https://github.com/bynaryDE/angular-extensions/blob/5dd6393/libs/composables/class/src/classes.composable.ts#L149)
+[class/src/classes.composable.ts:149](https://github.com/bynaryDE/angular-extensions/blob/dc79cc8/libs/composables/class/src/classes.composable.ts#L149)
 
 ___
 
@@ -563,7 +559,7 @@ A signal that allows to toggle the given modifier class on the host element
 
 #### Defined in
 
-[class/src/modifier.composable.ts:171](https://github.com/bynaryDE/angular-extensions/blob/5dd6393/libs/composables/class/src/modifier.composable.ts#L171)
+[class/src/modifier.composable.ts:171](https://github.com/bynaryDE/angular-extensions/blob/dc79cc8/libs/composables/class/src/modifier.composable.ts#L171)
 
 ___
 
@@ -627,4 +623,4 @@ Error - If no base class was provided via `options.baseClass` or via `provideBas
 
 #### Defined in
 
-[class/src/modifier-group.composable.ts:158](https://github.com/bynaryDE/angular-extensions/blob/5dd6393/libs/composables/class/src/modifier-group.composable.ts#L158)
+[class/src/modifier-group.composable.ts:158](https://github.com/bynaryDE/angular-extensions/blob/dc79cc8/libs/composables/class/src/modifier-group.composable.ts#L158)

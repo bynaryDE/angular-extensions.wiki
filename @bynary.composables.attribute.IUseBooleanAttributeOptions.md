@@ -29,7 +29,6 @@ The default value of the attribute, as a fallback, when no initial value has bee
 
 **`Example`**
 
-Applying a default value
 ```ts
 const isDisabled = useBooleanAttribute('disabled', { defaultValue: true });
 ```
@@ -50,7 +49,6 @@ This will output:
 
 **`Example`**
 
-Will not override if a value has been explicitly assigned in the DOM
 ```ts
 const isDisabled = useBooleanAttribute('disabled', { defaultValue: false });
 ```
@@ -75,7 +73,7 @@ This will output:
 
 #### Defined in
 
-[attribute/src/boolean-attribute.composable.ts:73](https://github.com/bynaryDE/angular-extensions/blob/5dd6393/libs/composables/attribute/src/boolean-attribute.composable.ts#L73)
+[attribute/src/boolean-attribute.composable.ts:73](https://github.com/bynaryDE/angular-extensions/blob/dc79cc8/libs/composables/attribute/src/boolean-attribute.composable.ts#L73)
 
 ___
 
@@ -102,7 +100,7 @@ This will output:
 
 #### Defined in
 
-[attribute/src/boolean-attribute.composable.ts:112](https://github.com/bynaryDE/angular-extensions/blob/5dd6393/libs/composables/attribute/src/boolean-attribute.composable.ts#L112)
+[attribute/src/boolean-attribute.composable.ts:112](https://github.com/bynaryDE/angular-extensions/blob/dc79cc8/libs/composables/attribute/src/boolean-attribute.composable.ts#L112)
 
 ___
 
@@ -137,13 +135,13 @@ This will output:
 
 #### Defined in
 
-[attribute/src/boolean-attribute.composable.ts:30](https://github.com/bynaryDE/angular-extensions/blob/5dd6393/libs/composables/attribute/src/boolean-attribute.composable.ts#L30)
+[attribute/src/boolean-attribute.composable.ts:30](https://github.com/bynaryDE/angular-extensions/blob/dc79cc8/libs/composables/attribute/src/boolean-attribute.composable.ts#L30)
 
 ___
 
 ### target
 
-• `Optional` **target**: [`Element`]( https://developer.mozilla.org/en-US/docs/Web/API/Element )
+• `Optional` **target**: [`Element`]( https://developer.mozilla.org/docs/Web/API/Element )
 
 The target element on which the attribute should be bound. Can be any HTMLElement.
 
@@ -164,4 +162,4 @@ bindBooleanAttribute('disabled', isDisabled, { target: document.body });
 
 #### Defined in
 
-[attribute/src/boolean-attribute.composable.ts:88](https://github.com/bynaryDE/angular-extensions/blob/5dd6393/libs/composables/attribute/src/boolean-attribute.composable.ts#L88)
+[attribute/src/boolean-attribute.composable.ts:88](https://github.com/bynaryDE/angular-extensions/blob/dc79cc8/libs/composables/attribute/src/boolean-attribute.composable.ts#L88)

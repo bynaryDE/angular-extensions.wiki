@@ -89,7 +89,7 @@ This will output:
 
 #### Defined in
 
-[attribute/src/attribute.composable.ts:247](https://github.com/bynaryDE/angular-extensions/blob/5dd6393/libs/composables/attribute/src/attribute.composable.ts#L247)
+[attribute/src/attribute.composable.ts:247](https://github.com/bynaryDE/angular-extensions/blob/dc79cc8/libs/composables/attribute/src/attribute.composable.ts#L247)
 
 ___
 
@@ -139,7 +139,7 @@ class MyComponent {
 
 #### Defined in
 
-[attribute/src/boolean-attribute.composable.ts:214](https://github.com/bynaryDE/angular-extensions/blob/5dd6393/libs/composables/attribute/src/boolean-attribute.composable.ts#L214)
+[attribute/src/boolean-attribute.composable.ts:235](https://github.com/bynaryDE/angular-extensions/blob/dc79cc8/libs/composables/attribute/src/boolean-attribute.composable.ts#L235)
 
 ___
 
@@ -163,8 +163,6 @@ Creates a signal that binds its value as an attribute on the host element or a d
 A signal holding the value of the attribute
 
 **`Example`**
-
-Default usage
 
 By default, this composable will read the value of the attribute from the usage in the template
 
@@ -190,8 +188,6 @@ This will output:
 ```
 
 **`Example`**
-
-Programmatically setting the value
 
 You can also change the value of the attribute programmatically by using the returned signal:
 
@@ -222,7 +218,7 @@ This will output:
 
 #### Defined in
 
-[attribute/src/attribute.composable.ts:200](https://github.com/bynaryDE/angular-extensions/blob/5dd6393/libs/composables/attribute/src/attribute.composable.ts#L200)
+[attribute/src/attribute.composable.ts:200](https://github.com/bynaryDE/angular-extensions/blob/dc79cc8/libs/composables/attribute/src/attribute.composable.ts#L200)
 
 ___
 
@@ -261,4 +257,4 @@ class MyComponent {
 
 #### Defined in
 
-[attribute/src/boolean-attribute.composable.ts:174](https://github.com/bynaryDE/angular-extensions/blob/5dd6393/libs/composables/attribute/src/boolean-attribute.composable.ts#L174)
+[attribute/src/boolean-attribute.composable.ts:194](https://github.com/bynaryDE/angular-extensions/blob/dc79cc8/libs/composables/attribute/src/boolean-attribute.composable.ts#L194)

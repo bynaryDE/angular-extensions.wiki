@@ -31,7 +31,7 @@ The possible color schemes
 
 #### Defined in
 
-[observer/src/color-scheme.composable.ts:8](https://github.com/bynaryDE/angular-extensions/blob/5dd6393/libs/composables/observer/src/color-scheme.composable.ts#L8)
+[observer/src/color-scheme.composable.ts:8](https://github.com/bynaryDE/angular-extensions/blob/dc79cc8/libs/composables/observer/src/color-scheme.composable.ts#L8)
 
 ## Functions
 
@@ -74,7 +74,7 @@ const isHandset = useBreakpoint(Breakpoints.Handset);
 
 #### Defined in
 
-[observer/src/breakpoint.composable.ts:26](https://github.com/bynaryDE/angular-extensions/blob/5dd6393/libs/composables/observer/src/breakpoint.composable.ts#L26)
+[observer/src/breakpoint.composable.ts:26](https://github.com/bynaryDE/angular-extensions/blob/dc79cc8/libs/composables/observer/src/breakpoint.composable.ts#L26)
 
 ___
 
@@ -140,7 +140,7 @@ resolved(); // 'light' <- will default to preferred
 
 #### Defined in
 
-[observer/src/color-scheme.composable.ts:107](https://github.com/bynaryDE/angular-extensions/blob/5dd6393/libs/composables/observer/src/color-scheme.composable.ts#L107)
+[observer/src/color-scheme.composable.ts:112](https://github.com/bynaryDE/angular-extensions/blob/dc79cc8/libs/composables/observer/src/color-scheme.composable.ts#L112)
 
 ___
 
@@ -177,7 +177,7 @@ target.setAttribute('dir', 'rtl'); // direction() === 'rtl'
 
 #### Defined in
 
-[observer/src/directionality.composable.ts:50](https://github.com/bynaryDE/angular-extensions/blob/5dd6393/libs/composables/observer/src/directionality.composable.ts#L50)
+[observer/src/directionality.composable.ts:50](https://github.com/bynaryDE/angular-extensions/blob/dc79cc8/libs/composables/observer/src/directionality.composable.ts#L50)
 
 ___
 
@@ -192,7 +192,7 @@ By default, the target is the ElementRef#nativeElement native element of the cur
 
 | Name | Type |
 | :------ | :------ |
-| `Target` | extends [`EventTarget`]( https://developer.mozilla.org/en-US/docs/Web/API/EventTarget ) |
+| `Target` | extends [`EventTarget`]( https://developer.mozilla.org/docs/Web/API/EventTarget ) |
 | `Name` | extends `string` |
 
 #### Parameters
@@ -224,7 +224,7 @@ const mouseEnter = useEvent('mouseenter', myChildElement);
 
 #### Defined in
 
-[observer/src/event.composable.ts:24](https://github.com/bynaryDE/angular-extensions/blob/5dd6393/libs/composables/observer/src/event.composable.ts#L24)
+[observer/src/event.composable.ts:24](https://github.com/bynaryDE/angular-extensions/blob/dc79cc8/libs/composables/observer/src/event.composable.ts#L24)
 
 ___
 
@@ -258,7 +258,7 @@ const isPortrait = useMediaQuery('(orientation: portrait)');
 
 #### Defined in
 
-[observer/src/media-query.composable.ts:18](https://github.com/bynaryDE/angular-extensions/blob/5dd6393/libs/composables/observer/src/media-query.composable.ts#L18)
+[observer/src/media-query.composable.ts:18](https://github.com/bynaryDE/angular-extensions/blob/dc79cc8/libs/composables/observer/src/media-query.composable.ts#L18)
 
 ___
 
@@ -290,4 +290,4 @@ preferred(); // 'light'
 
 #### Defined in
 
-[observer/src/color-scheme.composable.ts:57](https://github.com/bynaryDE/angular-extensions/blob/5dd6393/libs/composables/observer/src/color-scheme.composable.ts#L57)
+[observer/src/color-scheme.composable.ts:62](https://github.com/bynaryDE/angular-extensions/blob/dc79cc8/libs/composables/observer/src/color-scheme.composable.ts#L62)
