@@ -39,4 +39,4 @@ bindModifier('is-loading', isLoading, { baseClass: 'my-button' }); // <my-compon
 
 #### Defined in
 
-[class/src/modifier.composable.ts:26](https://github.com/bynaryDE/angular-extensions/blob/09f352a/libs/composables/class/src/modifier.composable.ts#L26)
+[class/src/modifier.composable.ts:26](https://github.com/bynaryDE/angular-extensions/blob/8c1907f/libs/composables/class/src/modifier.composable.ts#L26)
