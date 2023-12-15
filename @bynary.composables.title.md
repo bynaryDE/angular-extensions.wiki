@@ -56,7 +56,7 @@ class MyComponent {
 
 #### Defined in
 
-[title/src/title.composable.ts:28](https://github.com/bynaryDE/angular-extensions/blob/143c554/libs/composables/title/src/title.composable.ts#L28)
+[title/src/title.composable.ts:28](https://github.com/bynaryDE/angular-extensions/blob/993ef83/libs/composables/title/src/title.composable.ts#L28)
 
 ___
 
@@ -113,4 +113,4 @@ class MyComponent {
 
 #### Defined in
 
-[title/src/title.composable.ts:75](https://github.com/bynaryDE/angular-extensions/blob/143c554/libs/composables/title/src/title.composable.ts#L75)
+[title/src/title.composable.ts:75](https://github.com/bynaryDE/angular-extensions/blob/993ef83/libs/composables/title/src/title.composable.ts#L75)
