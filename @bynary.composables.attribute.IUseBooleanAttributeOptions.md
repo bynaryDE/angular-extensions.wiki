@@ -75,7 +75,7 @@ This will output:
 
 #### Defined in
 
-[attribute/src/boolean-attribute.composable.ts:73](https://github.com/bynaryDE/angular-extensions/blob/948e83e/libs/composables/attribute/src/boolean-attribute.composable.ts#L73)
+[attribute/src/boolean-attribute.composable.ts:73](https://github.com/bynaryDE/angular-extensions/blob/143c554/libs/composables/attribute/src/boolean-attribute.composable.ts#L73)
 
 ___
 
@@ -102,7 +102,7 @@ This will output:
 
 #### Defined in
 
-[attribute/src/boolean-attribute.composable.ts:112](https://github.com/bynaryDE/angular-extensions/blob/948e83e/libs/composables/attribute/src/boolean-attribute.composable.ts#L112)
+[attribute/src/boolean-attribute.composable.ts:112](https://github.com/bynaryDE/angular-extensions/blob/143c554/libs/composables/attribute/src/boolean-attribute.composable.ts#L112)
 
 ___
 
@@ -137,7 +137,7 @@ This will output:
 
 #### Defined in
 
-[attribute/src/boolean-attribute.composable.ts:30](https://github.com/bynaryDE/angular-extensions/blob/948e83e/libs/composables/attribute/src/boolean-attribute.composable.ts#L30)
+[attribute/src/boolean-attribute.composable.ts:30](https://github.com/bynaryDE/angular-extensions/blob/143c554/libs/composables/attribute/src/boolean-attribute.composable.ts#L30)
 
 ___
 
@@ -164,4 +164,4 @@ bindBooleanAttribute('disabled', isDisabled, { target: document.body });
 
 #### Defined in
 
-[attribute/src/boolean-attribute.composable.ts:88](https://github.com/bynaryDE/angular-extensions/blob/948e83e/libs/composables/attribute/src/boolean-attribute.composable.ts#L88)
+[attribute/src/boolean-attribute.composable.ts:88](https://github.com/bynaryDE/angular-extensions/blob/143c554/libs/composables/attribute/src/boolean-attribute.composable.ts#L88)
