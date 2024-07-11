@@ -35,4 +35,4 @@ const isHandset = useBreakpoint(Breakpoints.Handset);
 
 ## Defined in
 
-[observer/src/breakpoint.composable.ts:26](https://github.com/bynaryDE/angular-extensions/blob/f62a652e5902a291f31ea1030594c08ab44a0fe1/libs/composables/observer/src/breakpoint.composable.ts#L26)
+[observer/src/breakpoint.composable.ts:26](https://github.com/bynaryDE/angular-extensions/blob/561225efbb51019451599a0545f4666beb215df3/libs/composables/observer/src/breakpoint.composable.ts#L26)

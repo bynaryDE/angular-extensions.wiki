@@ -78,7 +78,7 @@ The selector function or key
 
 ### Defined in
 
-[ngxs/src/select.composable.ts:7](https://github.com/bynaryDE/angular-extensions/blob/f62a652e5902a291f31ea1030594c08ab44a0fe1/libs/composables/ngxs/src/select.composable.ts#L7)
+[ngxs/src/select.composable.ts:7](https://github.com/bynaryDE/angular-extensions/blob/561225efbb51019451599a0545f4666beb215df3/libs/composables/ngxs/src/select.composable.ts#L7)
 
 ## useSelect(selector)
 
@@ -127,7 +127,7 @@ The selector function or key
 
 ### Defined in
 
-[ngxs/src/select.composable.ts:8](https://github.com/bynaryDE/angular-extensions/blob/f62a652e5902a291f31ea1030594c08ab44a0fe1/libs/composables/ngxs/src/select.composable.ts#L8)
+[ngxs/src/select.composable.ts:8](https://github.com/bynaryDE/angular-extensions/blob/561225efbb51019451599a0545f4666beb215df3/libs/composables/ngxs/src/select.composable.ts#L8)
 
 ## useSelect(selector)
 
@@ -176,4 +176,4 @@ The selector function or key
 
 ### Defined in
 
-[ngxs/src/select.composable.ts:9](https://github.com/bynaryDE/angular-extensions/blob/f62a652e5902a291f31ea1030594c08ab44a0fe1/libs/composables/ngxs/src/select.composable.ts#L9)
+[ngxs/src/select.composable.ts:9](https://github.com/bynaryDE/angular-extensions/blob/561225efbb51019451599a0545f4666beb215df3/libs/composables/ngxs/src/select.composable.ts#L9)
