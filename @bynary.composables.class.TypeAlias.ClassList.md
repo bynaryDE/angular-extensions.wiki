@@ -6,4 +6,4 @@
 
 ## Defined in
 
-[class/src/classes.composable.ts:4](https://github.com/bynaryDE/angular-extensions/blob/300e7e2a61055b2a862201157b9851536d259f80/libs/composables/class/src/classes.composable.ts#L4)
+[class/src/classes.composable.ts:4](https://github.com/bynaryDE/angular-extensions/blob/f62a652e5902a291f31ea1030594c08ab44a0fe1/libs/composables/class/src/classes.composable.ts#L4)

@@ -27,7 +27,7 @@ bindModifierGroup(color, { baseClass: 'my-button' }); // <my-component class="my
 
 #### Defined in
 
-[class/src/modifier-group.composable.ts:26](https://github.com/bynaryDE/angular-extensions/blob/300e7e2a61055b2a862201157b9851536d259f80/libs/composables/class/src/modifier-group.composable.ts#L26)
+[class/src/modifier-group.composable.ts:26](https://github.com/bynaryDE/angular-extensions/blob/f62a652e5902a291f31ea1030594c08ab44a0fe1/libs/composables/class/src/modifier-group.composable.ts#L26)
 
 ***
 
@@ -53,4 +53,4 @@ useModifierGroup('primary', { baseClass: 'button', prefix: 'color' }); // <my-co
 
 #### Defined in
 
-[class/src/modifier-group.composable.ts:45](https://github.com/bynaryDE/angular-extensions/blob/300e7e2a61055b2a862201157b9851536d259f80/libs/composables/class/src/modifier-group.composable.ts#L45)
+[class/src/modifier-group.composable.ts:45](https://github.com/bynaryDE/angular-extensions/blob/f62a652e5902a291f31ea1030594c08ab44a0fe1/libs/composables/class/src/modifier-group.composable.ts#L45)

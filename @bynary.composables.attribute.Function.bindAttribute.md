@@ -30,4 +30,4 @@ The passed in signal (`value` parameter)
 
 ## Defined in
 
-[attribute/src/attribute.composable.ts:247](https://github.com/bynaryDE/angular-extensions/blob/300e7e2a61055b2a862201157b9851536d259f80/libs/composables/attribute/src/attribute.composable.ts#L247)
+[attribute/src/attribute.composable.ts:247](https://github.com/bynaryDE/angular-extensions/blob/f62a652e5902a291f31ea1030594c08ab44a0fe1/libs/composables/attribute/src/attribute.composable.ts#L247)
