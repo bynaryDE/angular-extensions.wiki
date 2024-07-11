@@ -1,7 +1,4 @@
-## @bynary/composables
-
-- [Home](../wiki/Home)
-- [Exports](../wiki/Exports)
+## API
 
 ### Modules
 

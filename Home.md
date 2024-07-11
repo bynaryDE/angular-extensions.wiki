@@ -9,4 +9,4 @@ This workspace contains a set of libraries to help you build Angular application
 
 | Name                                     | NPM                                                                                                               | Description                                                                                   |
 | ---------------------------------------- | ----------------------------------------------------------------------------------------------------------------- | --------------------------------------------------------------------------------------------- |
-| [@bynary/composables](libs/composables/) | [![npm](https://img.shields.io/npm/v/%40bynary%2Fcomposables)](https://www.npmjs.com/package/@bynary/composables) | A set of composable functions to help you build Angular applications faster. Based on signals |
+| [@bynary/composables](../wiki/libs/composables/) | [![npm](https://img.shields.io/npm/v/%40bynary%2Fcomposables)](https://www.npmjs.com/package/@bynary/composables) | A set of composable functions to help you build Angular applications faster. Based on signals |

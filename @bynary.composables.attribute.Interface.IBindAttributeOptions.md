@@ -1,32 +1,22 @@
+[@bynary/composables](../wiki/packages) / [@bynary/composables/attribute](../wiki/@bynary.composables.attribute) / IBindAttributeOptions
+
 # Interface: IBindAttributeOptions
 
-[@bynary/composables/attribute](../wiki/@bynary.composables.attribute).IBindAttributeOptions
+A set of options for [bindAttribute](../wiki/@bynary.composables.attribute.Function.bindAttribute)
 
-A set of options for [bindAttribute](../wiki/@bynary.composables.attribute#bindattribute)
+## Extended by
 
-## Hierarchy
-
-- **`IBindAttributeOptions`**
-
-  ↳ [`IUseAttributeOptions`](../wiki/@bynary.composables.attribute.IUseAttributeOptions)
-
-## Table of contents
-
-### Properties
-
-- [defaultValue](../wiki/@bynary.composables.attribute.IBindAttributeOptions#defaultvalue)
-- [namespace](../wiki/@bynary.composables.attribute.IBindAttributeOptions#namespace)
-- [target](../wiki/@bynary.composables.attribute.IBindAttributeOptions#target)
+- [`IUseAttributeOptions`](../wiki/@bynary.composables.attribute.Interface.IUseAttributeOptions)
 
 ## Properties
 
-### defaultValue
+### defaultValue?
 
-• `Optional` **defaultValue**: `string`
+> `optional` **defaultValue**: `string`
 
 The default value of the attribute, as a fallback, when no initial value has been defined and no value has been assigned in the DOM
 
-**`Example`**
+#### Examples
 
 ```ts
 const label = useAttribute('label', { defaultValue: 'baz' });
@@ -42,8 +32,6 @@ Either of the above will output:
 ```html
 <my-component label="baz"></my-component>
 ```
-
-**`Example`**
 
 ```ts
 const label = useAttribute('label', { defaultValue: 'baz' });
@@ -62,17 +50,17 @@ Either of the above will output:
 
 #### Defined in
 
-[attribute/src/attribute.composable.ts:65](https://github.com/bynaryDE/angular-extensions/blob/71a949a/libs/composables/attribute/src/attribute.composable.ts#L65)
+[attribute/src/attribute.composable.ts:65](https://github.com/bynaryDE/angular-extensions/blob/300e7e2a61055b2a862201157b9851536d259f80/libs/composables/attribute/src/attribute.composable.ts#L65)
 
-___
+***
 
-### namespace
+### namespace?
 
-• `Optional` **namespace**: `string`
+> `optional` **namespace**: `string`
 
 The namespace of the attribute
 
-**`Example`**
+#### Example
 
 A namespace `xyz` will result in an attribute `my:<attribute-name>`:
 
@@ -93,17 +81,17 @@ Either of the above will output:
 
 #### Defined in
 
-[attribute/src/attribute.composable.ts:28](https://github.com/bynaryDE/angular-extensions/blob/71a949a/libs/composables/attribute/src/attribute.composable.ts#L28)
+[attribute/src/attribute.composable.ts:28](https://github.com/bynaryDE/angular-extensions/blob/300e7e2a61055b2a862201157b9851536d259f80/libs/composables/attribute/src/attribute.composable.ts#L28)
 
-___
+***
 
-### target
+### target?
 
-• `Optional` **target**: [`Element`]( https://developer.mozilla.org/docs/Web/API/Element )
+> `optional` **target**: [`Element`](https://developer.mozilla.org/docs/Web/API/Element)
 
 The target element on which the attribute should be bound
 
-**`Example`**
+#### Example
 
 ```ts
 import { useAttribute } from '@bynary/composables/attribute';
@@ -119,4 +107,4 @@ class MyComponent {
 
 #### Defined in
 
-[attribute/src/attribute.composable.ts:83](https://github.com/bynaryDE/angular-extensions/blob/71a949a/libs/composables/attribute/src/attribute.composable.ts#L83)
+[attribute/src/attribute.composable.ts:83](https://github.com/bynaryDE/angular-extensions/blob/300e7e2a61055b2a862201157b9851536d259f80/libs/composables/attribute/src/attribute.composable.ts#L83)

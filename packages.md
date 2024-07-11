@@ -1,8 +1,6 @@
 # @bynary/composables
 
-## Table of contents
-
-### Modules
+## Modules
 
 - [@bynary/composables/attribute](../wiki/@bynary.composables.attribute)
 - [@bynary/composables/class](../wiki/@bynary.composables.class)

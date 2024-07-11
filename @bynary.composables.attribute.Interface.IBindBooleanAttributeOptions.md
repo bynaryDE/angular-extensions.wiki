@@ -1,32 +1,22 @@
+[@bynary/composables](../wiki/packages) / [@bynary/composables/attribute](../wiki/@bynary.composables.attribute) / IBindBooleanAttributeOptions
+
 # Interface: IBindBooleanAttributeOptions
 
-[@bynary/composables/attribute](../wiki/@bynary.composables.attribute).IBindBooleanAttributeOptions
+A set of options for [bindBooleanAttribute](../wiki/@bynary.composables.attribute.Function.bindBooleanAttribute)
 
-A set of options for [bindBooleanAttribute](../wiki/@bynary.composables.attribute#bindbooleanattribute)
+## Extended by
 
-## Hierarchy
-
-- **`IBindBooleanAttributeOptions`**
-
-  ↳ [`IUseBooleanAttributeOptions`](../wiki/@bynary.composables.attribute.IUseBooleanAttributeOptions)
-
-## Table of contents
-
-### Properties
-
-- [defaultValue](../wiki/@bynary.composables.attribute.IBindBooleanAttributeOptions#defaultvalue)
-- [namespace](../wiki/@bynary.composables.attribute.IBindBooleanAttributeOptions#namespace)
-- [target](../wiki/@bynary.composables.attribute.IBindBooleanAttributeOptions#target)
+- [`IUseBooleanAttributeOptions`](../wiki/@bynary.composables.attribute.Interface.IUseBooleanAttributeOptions)
 
 ## Properties
 
-### defaultValue
+### defaultValue?
 
-• `Optional` **defaultValue**: `boolean`
+> `optional` **defaultValue**: `boolean`
 
 The default value of the attribute, as a fallback, when no initial value has been defined and no value has been assigned in the DOM
 
-**`Example`**
+#### Examples
 
 ```ts
 const isDisabled = useBooleanAttribute('disabled', { defaultValue: true });
@@ -45,8 +35,6 @@ This will output:
 ```html
 <my-component disabled></my-component>
 ```
-
-**`Example`**
 
 ```ts
 const isDisabled = useBooleanAttribute('disabled', { defaultValue: false });
@@ -68,17 +56,17 @@ This will output:
 
 #### Defined in
 
-[attribute/src/boolean-attribute.composable.ts:73](https://github.com/bynaryDE/angular-extensions/blob/71a949a/libs/composables/attribute/src/boolean-attribute.composable.ts#L73)
+[attribute/src/boolean-attribute.composable.ts:73](https://github.com/bynaryDE/angular-extensions/blob/300e7e2a61055b2a862201157b9851536d259f80/libs/composables/attribute/src/boolean-attribute.composable.ts#L73)
 
-___
+***
 
-### namespace
+### namespace?
 
-• `Optional` **namespace**: `string`
+> `optional` **namespace**: `string`
 
 The namespace of the attribute
 
-**`Example`**
+#### Example
 
 a namespace `xyz` will result in an attribute `xyz:<attribute-name>`:
 
@@ -99,17 +87,17 @@ This will output:
 
 #### Defined in
 
-[attribute/src/boolean-attribute.composable.ts:30](https://github.com/bynaryDE/angular-extensions/blob/71a949a/libs/composables/attribute/src/boolean-attribute.composable.ts#L30)
+[attribute/src/boolean-attribute.composable.ts:30](https://github.com/bynaryDE/angular-extensions/blob/300e7e2a61055b2a862201157b9851536d259f80/libs/composables/attribute/src/boolean-attribute.composable.ts#L30)
 
-___
+***
 
-### target
+### target?
 
-• `Optional` **target**: [`Element`]( https://developer.mozilla.org/docs/Web/API/Element )
+> `optional` **target**: [`Element`](https://developer.mozilla.org/docs/Web/API/Element)
 
 The target element on which the attribute should be bound. Can be any HTMLElement.
 
-**`Example`**
+#### Example
 
 ```ts
 const isDisabled = useBooleanAttribute('disabled', { target: document.body });
@@ -122,4 +110,4 @@ bindBooleanAttribute('disabled', isDisabled, { target: document.body });
 
 #### Defined in
 
-[attribute/src/boolean-attribute.composable.ts:88](https://github.com/bynaryDE/angular-extensions/blob/71a949a/libs/composables/attribute/src/boolean-attribute.composable.ts#L88)
+[attribute/src/boolean-attribute.composable.ts:88](https://github.com/bynaryDE/angular-extensions/blob/300e7e2a61055b2a862201157b9851536d259f80/libs/composables/attribute/src/boolean-attribute.composable.ts#L88)
